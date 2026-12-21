@@ -33,8 +33,8 @@ export const contact = {
       id: 'codeforces',
       number: '04',
       platform: 'CODEFORCES',
-      handle: 'SPECIALIST · 1450+',
-      url: 'https://codeforces.com/profile/ashraf1600',
+      handle: 'THE_PHOENIX · MAX 1133 · 335+ SOLVED',
+      url: 'https://codeforces.com/profile/The_phoenix',
       caption: 'ALGORITHMS & CONTESTS',
     },
     {
