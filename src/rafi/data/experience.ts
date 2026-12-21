@@ -71,11 +71,11 @@ export const experienceOrganizations: ExperienceOrganization[] = [
     arrangement: 'UNIVERSITY · CUET',
     dates: 'JAN 2023 — PRESENT',
     location: 'CHATTOGRAM, BANGLADESH',
-    introduction: 'Conducting supervised AI/ML research with Dr. Mahfuzul Hoq Chowdhury and multi-author student teams across Computer Vision, RAG architectures, Explainable AI, and cybersecurity — authoring 7 papers (5 accepted, 3 first-author) while leading tech seminars and academic mentoring.',
+    introduction: 'Conducting supervised AI/ML research with Dr. Mahfuzul Hoq Chowdhury and multi-author student teams across Computer Vision, RAG architectures, Explainable AI, and cybersecurity — authoring 7 papers (2 published in IEEE Xplore, 3 accepted, 3 first-author) while leading tech seminars and academic mentoring.',
     background: '/assets/experience/cuet.webp',
     accent: '#69E49C',
     projects: [
-      { name: '7 Research Papers (5 Accepted)', note: 'Accepted at IEEE ICDSBS, IEEE OMLET (×2), ICCPCT & IEEE QPAIN 2026', label: '5 ACCEPTED' },
+      { name: '7 Research Papers (2 IEEE Xplore · 3 Accepted)', note: 'Published at IEEE ICDSBS & ICCPCT; accepted at IEEE OMLET (×2) & IEEE QPAIN 2026', label: 'IEEE XPLORE' },
       { name: 'Undergraduate Thesis: BondhuAI-BN', note: 'Culturally-aware Bengali mental health support via Scoped Multi-Agent RAG & LoRA', label: 'THESIS' },
       { name: 'Supervisor & Team Coordination', note: 'End-to-end literature review, experimental design, SHAP/ablation analysis & IEEE writing' },
       { name: 'Academic Mentoring & Tech Seminars', note: 'General Secretary (Cox’s Bazar Student Forum, CUET) — seminars & peer mentoring', label: 'MENTORING' },

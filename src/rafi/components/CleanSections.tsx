@@ -276,7 +276,7 @@ export function CleanProjects() {
 /* ------------------------------- RESEARCH ------------------------------- */
 
 const statusText: Record<string, string> = {
-  accepted: "Accepted", submitted: "Under review", proposal: "Proposal", ongoing: "In progress",
+  published: "Published · IEEE Xplore", accepted: "Accepted", submitted: "Under review", proposal: "Proposal", ongoing: "In progress",
 };
 const ME = /(Ashraful Islam|Ashraf-[Uu]l-Islam)/;
 
@@ -295,18 +295,19 @@ function Authors({ text }: { text?: string }) {
 }
 
 export function CleanResearch() {
+  const published = researchRecords.filter((r) => r.statusKind === "published").length;
   const accepted = researchRecords.filter((r) => r.statusKind === "accepted").length;
   const firstAuthorCount = researchRecords.filter((r) => r.firstAuthor).length;
   return (
     <section className="cs" id="research" aria-labelledby="cs-research-title">
       <div className="cs__wrap">
-        <Folio index="06" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${accepted} ACCEPTED · ${firstAuthorCount} FIRST-AUTHOR`} />
+        <Folio index="06" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${published} PUBLISHED · ${accepted} ACCEPTED`} />
         <Head
           id="cs-research-title"
           eyebrow="PUBLICATIONS &amp; THESIS"
           title="RESEARCH"
           em="papers."
-          intro={`${researchRecords.length} papers on Vision Transformers, retrieval-augmented generation, explainable ML and IoT security — ${accepted} accepted across IEEE and international conferences in 2026 (${firstAuthorCount} as first author), conducted under faculty supervision at CUET.`}
+          intro={`${researchRecords.length} papers on Vision Transformers, retrieval-augmented generation, explainable ML and IoT security — ${published} published in IEEE Xplore and ${accepted} accepted at IEEE conferences in 2026 (${firstAuthorCount} as first author), conducted under faculty supervision at CUET.`}
         />
 
         <article className="cs__card cs__thesis" aria-label="Undergraduate Thesis">
@@ -333,6 +334,7 @@ export function CleanResearch() {
                 </div>
                 <h3 className="cs__paper-title">{r.title}</h3>
                 <Authors text={r.authors} />
+                {r.doi && <p className="cs__paper-doi">DOI: {r.doi}</p>}
                 <p className="cs__paper-abstract">{r.abstract}</p>
                 <div className="cs__paper-foot">
                   <Chips items={r.tags.slice(0, 4)} />

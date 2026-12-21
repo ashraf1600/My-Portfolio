@@ -10,11 +10,12 @@ export type ResearchRecord = {
   venue: string;
   year: string;
   status: string;
-  statusKind: 'accepted' | 'submitted' | 'proposal' | 'ongoing';
+  statusKind: 'published' | 'accepted' | 'submitted' | 'proposal' | 'ongoing';
   statusDetail: string;
   abstract: string;
   authors?: string;
   firstAuthor?: boolean;
+  doi?: string;
   tags: string[];
   cover: string;
   accent: string;
@@ -36,18 +37,21 @@ export const researchRecords: ResearchRecord[] = [
     title: 'An Explainable Machine Learning and Ensemble Voting Classifier for Cyber Attack Detection in Highly Imbalanced IoT Networks',
     shortTitle: 'IOT CYBER ATTACK DETECTION',
     domain: 'IOT SECURITY & XAI',
-    venue: 'IEEE 2026 3rd International Conference on Data Science and Business Systems (ICDSBS 2026)',
+    venue: '2026 International Conference on Data Science and Business Systems (ICDSBS), IEEE · Singapore',
     year: '2026',
-    status: 'Accepted · IEEE ICDSBS 2026',
-    statusKind: 'accepted',
-    statusDetail: 'Accepted for presentation and IEEE Xplore proceedings publication at ICDSBS 2026.',
+    status: 'Published · IEEE Xplore',
+    statusKind: 'published',
+    statusDetail: 'Published in IEEE Xplore (10 August 2026). DOI: 10.1109/ICDSBS69077.2026.11634937.',
     abstract: 'Proposes an explainable ensemble voting classifier for detecting sophisticated cyber attacks in highly imbalanced IoT network environments. Combines diverse base learners with dynamic class-balancing and utilizes SHAP (SHapley Additive exPlanations) to interpret model decisions on critical minority attack vectors.',
-    authors: 'Ashraful Islam · Towhidul Islam · Dr. Mahfuzulhoq Chowdhury',
+    authors: 'Ashraf-Ul-Islam · Towhidul Islam · Dr. Mahfuzulhoq Chowdhury · Riad Hossain',
     firstAuthor: true,
+    doi: '10.1109/ICDSBS69077.2026.11634937',
     tags: ['IoT Security', 'Explainable AI (XAI)', 'Ensemble Classifier', 'SHAP', 'Cybersecurity'],
     cover: '/assets/research/iot-cyber-attack.webp',
     accent: '#dfaa8d',
-    links: [],
+    links: [
+      { label: 'IEEE Xplore', url: 'https://ieeexplore.ieee.org/document/11634937', note: 'Published paper on IEEE Xplore' },
+    ],
   },
   {
     id: 'ccmk-rag',
@@ -73,18 +77,20 @@ export const researchRecords: ResearchRecord[] = [
     title: 'Vision Transformer-Based Detection of Counterfeit Bangladeshi Banknotes Using the DeiT-Tiny Architecture',
     shortTitle: 'DEIT BANKNOTE AUTHENTICATION',
     domain: 'COMPUTER VISION & VIT',
-    venue: 'International Conference on Circuit Power & Computing Technologies (ICCPCT-2026)',
+    venue: '2026 9th International Conference on Circuit, Power & Computing Technologies (ICCPCT), IEEE · India',
     year: '2026',
-    status: 'Accepted · ICCPCT 2026',
-    statusKind: 'accepted',
-    statusDetail: 'Accepted for presentation and proceedings publication at ICCPCT 2026. Powers the NoteCheck industry system.',
+    status: 'Published · IEEE Xplore',
+    statusKind: 'published',
+    statusDetail: 'Published in IEEE Xplore (21 August 2026). DOI: 10.1109/ICCPCT70290.2026.11654969. Powers the NoteCheck system.',
     abstract: 'Fine-tunes a Data-efficient Image Transformer (DeiT-Tiny) architecture coupled with bilateral edge extraction and homography rectification to discriminate micro-print, watermark fidelity, and intaglio ink patterns on Bangladeshi banknotes with ~97.88% accuracy.',
-    authors: 'Ashraful Islam · Dr. Mahfuzulhoq Chowdhury · Towhidul Islam',
+    authors: 'Ashraf-Ul-Islam · Towhidul Islam · Kahakashan Ashraf · Dr. Mahfuzulhoq Chowdhury',
     firstAuthor: true,
+    doi: '10.1109/ICCPCT70290.2026.11654969',
     tags: ['Vision Transformer', 'DeiT', 'Counterfeit Detection', 'PyTorch', 'OpenCV'],
     cover: '/assets/research/banknote-vit.webp',
     accent: '#c99195',
     links: [
+      { label: 'IEEE Xplore', url: 'https://ieeexplore.ieee.org/document/11654969', note: 'Published paper on IEEE Xplore' },
       { label: 'Live System (NoteCheck)', url: 'https://notecheck-frontend.onrender.com/', note: 'Production web application' },
       { label: 'GitHub Repository', url: 'https://github.com/CUET-Synesis-IT/NoteCheck', note: 'Open-source implementation' },
     ],

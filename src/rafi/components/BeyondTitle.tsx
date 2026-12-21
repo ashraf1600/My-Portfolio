@@ -82,7 +82,7 @@ export default function BeyondTitle() {
                 </p>
 
                 <p>
-                  Collaborating with faculty supervisors and peer teams at CUET, I have authored and co-authored <strong>7 research papers</strong> (5 accepted across IEEE &amp; international venues, 3 as first author) spanning Vision Transformers, Retrieval-Augmented Generation, Explainable AI, and IoT security — alongside my undergraduate thesis, <strong>BondhuAI-BN</strong> (a culturally-aware Bengali multi-agent RAG system).
+                  Collaborating with faculty supervisors and peer teams at CUET, I have authored and co-authored <strong>7 research papers</strong> (2 published in IEEE Xplore, 3 accepted at IEEE conferences, 3 as first author) spanning Vision Transformers, Retrieval-Augmented Generation, Explainable AI, and IoT security — alongside my undergraduate thesis, <strong>BondhuAI-BN</strong> (a culturally-aware Bengali multi-agent RAG system).
                 </p>
 
                 <p>
