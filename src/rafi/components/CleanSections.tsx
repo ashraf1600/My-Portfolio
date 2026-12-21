@@ -294,14 +294,71 @@ function Authors({ text }: { text?: string }) {
   );
 }
 
+type ResearchFilter = "all" | "published" | "first-author" | "accepted" | "ongoing";
+
+function buildBibtex(r: (typeof researchRecords)[number]) {
+  const key = `islam2026${r.id.replace(/[^a-z0-9]/gi, "")}`;
+  const authors = (r.authors || "Ashraf-Ul-Islam")
+    .split(" · ")
+    .map((a) => a.replace(/^Dr\.\s*/i, "").trim())
+    .join(" and ");
+  const lines = [
+    `@inproceedings{${key},`,
+    `  author    = {${authors}},`,
+    `  title     = {{${r.title}}},`,
+    `  booktitle = {${r.venue}},`,
+    `  year      = {${r.year}}${r.doi ? "," : ""}`,
+  ];
+  if (r.doi) lines.push(`  doi       = {${r.doi}}`);
+  lines.push("}");
+  return lines.join("\n");
+}
+
 export function CleanResearch() {
+  const [filter, setFilter] = useState<ResearchFilter>("all");
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+
   const published = researchRecords.filter((r) => r.statusKind === "published").length;
   const accepted = researchRecords.filter((r) => r.statusKind === "accepted").length;
   const firstAuthorCount = researchRecords.filter((r) => r.firstAuthor).length;
+  const ongoing = researchRecords.filter((r) => r.statusKind === "ongoing").length;
+
+  const researchFilters: { key: ResearchFilter; label: string; count: number }[] = [
+    { key: "all", label: "All papers", count: researchRecords.length },
+    { key: "published", label: "IEEE Xplore Published", count: published },
+    { key: "first-author", label: "First Author", count: firstAuthorCount },
+    { key: "accepted", label: "Accepted", count: accepted },
+    { key: "ongoing", label: "In Progress", count: ongoing },
+  ];
+
+  const visiblePapers = researchRecords.filter((r) => {
+    if (filter === "all") return true;
+    if (filter === "first-author") return Boolean(r.firstAuthor);
+    return r.statusKind === filter;
+  });
+
+  const copyBibtex = async (paper: (typeof researchRecords)[number]) => {
+    const bib = buildBibtex(paper);
+    try {
+      await navigator.clipboard.writeText(bib);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = bib;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+    }
+    setCopiedId(paper.id);
+    window.setTimeout(() => setCopiedId((prev) => (prev === paper.id ? null : prev)), 2000);
+  };
+
   return (
     <section className="cs" id="research" aria-labelledby="cs-research-title">
       <div className="cs__wrap">
-        <Folio index="06" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${published} PUBLISHED · ${accepted} ACCEPTED`} />
+        <Folio index="03" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${published} PUBLISHED · ${accepted} ACCEPTED`} />
         <Head
           id="cs-research-title"
           eyebrow="PUBLICATIONS &amp; THESIS"
@@ -320,8 +377,22 @@ export function CleanResearch() {
           <Chips items={undergraduateThesis.tags} />
         </article>
 
+        <div className="cs__filters cs__filters--research" role="group" aria-label="Filter research publications">
+          {researchFilters.map((f) => (
+            <button
+              key={f.key}
+              type="button"
+              className={filter === f.key ? "is-active" : ""}
+              aria-pressed={filter === f.key}
+              onClick={() => setFilter(f.key)}
+            >
+              {f.label} <small>{f.count}</small>
+            </button>
+          ))}
+        </div>
+
         <ol className="cs__papers">
-          {researchRecords.map((r) => (
+          {visiblePapers.map((r) => (
             <li key={r.id} className="cs__paper">
               <span className="cs__paper-num">{r.index}</span>
               <div>
@@ -334,17 +405,42 @@ export function CleanResearch() {
                 </div>
                 <h3 className="cs__paper-title">{r.title}</h3>
                 <Authors text={r.authors} />
-                {r.doi && <p className="cs__paper-doi">DOI: {r.doi}</p>}
+                {r.doi && (
+                  <p className="cs__paper-doi">
+                    DOI:{" "}
+                    <a href={`https://doi.org/${r.doi}`} {...ext}>
+                      {r.doi}
+                    </a>
+                  </p>
+                )}
                 <p className="cs__paper-abstract">{r.abstract}</p>
                 <div className="cs__paper-foot">
                   <Chips items={r.tags.slice(0, 4)} />
-                  {r.links.length > 0 && (
-                    <div className="cs__paper-links">
-                      {r.links.map((l) => (
-                        <a key={l.url} className="cs__link" href={l.url} {...ext}>{l.label} ↗</a>
-                      ))}
-                    </div>
-                  )}
+                  <div className="cs__paper-actions">
+                    {r.links.map((l) => {
+                      const isPrimary = l.label.toLowerCase().includes("ieee");
+                      return (
+                        <a
+                          key={l.url}
+                          className={isPrimary ? "cs__btn cs__btn--solid cs__btn--compact" : "cs__btn cs__btn--compact"}
+                          href={l.url}
+                          {...ext}
+                        >
+                          {l.label} <span aria-hidden="true">↗</span>
+                        </a>
+                      );
+                    })}
+                    {(r.statusKind === "published" || r.statusKind === "accepted") && (
+                      <button
+                        type="button"
+                        className={`cs__btn cs__btn--compact cs__btn--cite${copiedId === r.id ? " is-copied" : ""}`}
+                        onClick={() => copyBibtex(r)}
+                        aria-label={`Copy BibTeX citation for ${r.title}`}
+                      >
+                        {copiedId === r.id ? "✓ Copied BibTeX" : "Copy BibTeX"}
+                      </button>
+                    )}
+                  </div>
                 </div>
               </div>
             </li>
@@ -384,7 +480,7 @@ export function CleanSkills() {
       </div>
 
       <div className="cs__wrap">
-        <Folio index="03" label="SKILLS & TOOLS" right={`${allSkills.length} TOOLS · ${skillGroups.length} DISCIPLINES`} />
+        <Folio index="06" label="SKILLS & TOOLS" right={`${allSkills.length} TOOLS · ${skillGroups.length} DISCIPLINES`} />
         <Head
           id="cs-skills-title"
           eyebrow="WHAT I WORK WITH"
@@ -441,7 +537,7 @@ export function CleanEducation() {
   return (
     <section className="cs" id="education" aria-labelledby="cs-edu-title">
       <div className="cs__wrap">
-        <Folio index="09" label="EDUCATION" right="THE PATH SO FAR" />
+        <Folio index="08" label="EDUCATION" right="THE PATH SO FAR" />
         <Head id="cs-edu-title" eyebrow="ACADEMIC BACKGROUND" title="EDUCATION" em="the path." />
         <ol className="cs__edu">
           {schools.map((e, i) => (

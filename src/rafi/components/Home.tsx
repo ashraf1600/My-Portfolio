@@ -57,8 +57,8 @@ export default function Home() {
               <a href="#beyond-title">
                 PROFILE <span aria-hidden="true">↗</span>
               </a>
-              <a href="#skills">
-                SKILLS <span aria-hidden="true">↗</span>
+              <a href="#research">
+                RESEARCH <span aria-hidden="true">↗</span>
               </a>
               <a href="#experience">
                 EXPERIENCE <span aria-hidden="true">↗</span>
@@ -66,10 +66,10 @@ export default function Home() {
               <a href="#selected-work">
                 PROJECTS <span aria-hidden="true">↗</span>
               </a>
-              <a href="#research">
-                RESEARCH <span aria-hidden="true">↗</span>
+              <a href="#skills">
+                SKILLS <span aria-hidden="true">↗</span>
               </a>
-              <a title="NextGen AI: engineering notes on RAG, agents, MLOps, Docker and AWS" href="/NextGen-AI/">
+              <a title="NextGen AI: Bengali engineering notes on RAG, agents, MLOps, Docker and AWS" href="/NextGen-AI/">
                 NEXTGEN AI DOCS <span aria-hidden="true">↗</span>
               </a>
               <a className="site-nav__contact" href="#contact">
@@ -94,8 +94,8 @@ export default function Home() {
                   PROFILE <span aria-hidden="true">↗</span>
                 </a>
 
-                <a href="#skills">
-                  SKILLS <span aria-hidden="true">↗</span>
+                <a href="#research">
+                  RESEARCH <span aria-hidden="true">↗</span>
                 </a>
 
                 <a href="#experience">
@@ -106,8 +106,8 @@ export default function Home() {
                   PROJECTS <span aria-hidden="true">↗</span>
                 </a>
 
-                <a href="#research">
-                  RESEARCH <span aria-hidden="true">↗</span>
+                <a href="#skills">
+                  SKILLS <span aria-hidden="true">↗</span>
                 </a>
 
                 <a href="#education">
@@ -161,7 +161,7 @@ export default function Home() {
                 <div className="hero__masthead-mask">
                   <p className="hero__masthead" data-enter="headline">
                     <span className="hero__masthead-pre">
-                      AI ENGINEERING
+                      AI RESEARCH
                     </span>
                     <span className="hero__masthead-core">
                       &amp; MLOPS
@@ -208,12 +208,12 @@ export default function Home() {
                 <div className="hero__side-line"></div>
 
                 <span className="eyebrow">
-                  FROM RESEARCH<br />
-                  TO PRODUCTION
+                  3 IEEE XPLORE · 2 ACCEPTED<br />
+                  RESEARCH TO PRODUCTION
                 </span>
 
                 <p className="hero__side-manifesto">
-                  MODELS<br />
+                  RESEARCH<br />
                   <em>MADE</em><br />
                   REAL<span className="accent-dot">.</span>
                 </p>
@@ -245,10 +245,10 @@ export default function Home() {
 
                     <span className="hero__role-copy">
                       <strong>
-                        ML &amp; DATAOPS<br />
-                        INTERN
+                        AI RESEARCHER &amp;<br />
+                        EDUCATOR
                       </strong>
-                      <small>PORIDHI.IO</small>
+                      <small>CUET · 6 PAPERS · NEXTGEN AI</small>
                     </span>
                   </li>
 
@@ -257,10 +257,10 @@ export default function Home() {
 
                     <span className="hero__role-copy">
                       <strong>
-                        AI RESEARCHER &amp;<br />
-                        TECH AUTHOR
+                        ML &amp; DATAOPS<br />
+                        INTERN
                       </strong>
-                      <small>CUET · 6 PAPERS · NEXTGEN AI</small>
+                      <small>PORIDHI.IO · DHAKA</small>
                     </span>
                   </li>
                 </ol>
@@ -343,9 +343,9 @@ export default function Home() {
               <div className="hero__action-group">
                 <a
                   className="hero__cta"
-                  href="#selected-work"
+                  href="#research"
                 >
-                  <span>EXPLORE SELECTED WORK</span>
+                  <span>EXPLORE RESEARCH PAPERS</span>
                   <span
                     className="hero__cta-arrow"
                     aria-hidden="true"
@@ -377,15 +377,56 @@ export default function Home() {
             </div>
           </section>
 
-          {/* Remaining portfolio sections */}
+          {/* Above-the-fold research & credential summary strip (visible on desktop & mobile) */}
+          <aside className="hero-metrics" aria-label="Research and academic highlights">
+            <div className="hero-metrics__inner">
+              <a className="hero-metrics__item" href="#research">
+                <span className="hero-metrics__val">03</span>
+                <span className="hero-metrics__copy">
+                  <strong>IEEE XPLORE PUBLISHED</strong>
+                  <small>ICDSBS · ICCPCT · QPAIN 2026</small>
+                </span>
+              </a>
+              <a className="hero-metrics__item" href="#research">
+                <span className="hero-metrics__val">02</span>
+                <span className="hero-metrics__copy">
+                  <strong>IEEE ACCEPTED</strong>
+                  <small>IEEE OMLET 2026 (×2)</small>
+                </span>
+              </a>
+              <a className="hero-metrics__item" href="#research">
+                <span className="hero-metrics__val">03</span>
+                <span className="hero-metrics__copy">
+                  <strong>FIRST-AUTHOR PAPERS</strong>
+                  <small>ViT · IoT XAI · Forensics</small>
+                </span>
+              </a>
+              <a className="hero-metrics__item" href="#education">
+                <span className="hero-metrics__val">3.52</span>
+                <span className="hero-metrics__copy">
+                  <strong>B.SC. CSE · CUET</strong>
+                  <small>Final Year · Thesis: BondhuAI-BN</small>
+                </span>
+              </a>
+              <a className="hero-metrics__item hero-metrics__item--accent" href="/NextGen-AI/">
+                <span className="hero-metrics__val">DOCS</span>
+                <span className="hero-metrics__copy">
+                  <strong>NEXTGEN AI (BANGLA) ↗</strong>
+                  <small>Open-Source LLM, RAG &amp; MLOps Guide</small>
+                </span>
+              </a>
+            </div>
+          </aside>
+
+          {/* Remaining portfolio sections — research-first order */}
           <BeyondTitle />
-          <CleanSkills />
+          <CleanResearch />
           <CleanExperience />
           <CleanProjects />
-          <CleanResearch />
+          <CleanSkills />
           <AchievementsGallery />
-          <ClientProjects />
           <CleanEducation />
+          <ClientProjects />
           <ContactClosingChapter />
         </main>
       </div>

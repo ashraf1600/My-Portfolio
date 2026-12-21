@@ -16,7 +16,7 @@ export default function ClientProjects() {
 
   <div className="cp__container">
     <div className="cp__topline" data-cp-reveal>
-      <span><i className="cp__on-air" aria-hidden="true"></i> 08 / CLIENT PROJECTS</span>
+      <span><i className="cp__on-air" aria-hidden="true"></i> 09 / CLIENT PROJECTS</span>
       <span className="cp__topline-rule" aria-hidden="true"></span>
       <span>REAL BRANDS / REAL WORLD <b aria-hidden="true">✳</b></span>
     </div>
