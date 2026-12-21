@@ -1,6 +1,6 @@
 import { cx, css } from "../utils/jsx";
 import { achievements } from '../data/achievements';
-import { cloudinarySrcset, cloudinaryResized } from '../utils/cloudinaryImages';
+import { cloudinaryResized } from '../utils/cloudinaryImages';
 
 export default function AchievementsGallery() {
 
@@ -35,9 +35,9 @@ export default function AchievementsGallery() {
           <div className="aw__exhibit-watermark" aria-hidden="true">A<span>✳</span></div>
           <div className="aw__photo-stack">
             {achievements.map((entry, i) => (
-              <figure className={cx(['aw__photo', i === 0 && 'is-active'])} data-aw-photo={i} hidden={i !== 0}>
-                <img className="aw__photo-blur" src={entry.photo} alt="" loading="lazy" decoding="async" aria-hidden="true" />
-                <img className="aw__photo-main" src={entry.photo} srcSet={cloudinarySrcset(entry.photo, [360, 640, 900, 1050])} sizes="(max-width: 680px) 92vw, (max-width: 1200px) 55vw, 700px" alt={entry.photoAlt} width={entry.photoWidth} height={entry.photoHeight} loading="lazy" decoding="async" />
+              <figure key={entry.id} className={cx(['aw__photo', i === 0 && 'is-active'])} data-aw-photo={i} hidden={i !== 0}>
+                <img className="aw__photo-blur" src={entry.photo} alt="" decoding="async" aria-hidden="true" />
+                <img className="aw__photo-main" src={entry.photo} alt={entry.photoAlt} width={entry.photoWidth} height={entry.photoHeight} decoding="async" />
               </figure>
             ))}
           </div>
@@ -67,8 +67,14 @@ export default function AchievementsGallery() {
                   <div><small>WHEN</small><strong>{entry.date}</strong></div>
                 </div>
                 <div className="aw__story-actions">
-                  <a className="aw__original" href={entry.externalUrl} target="_blank" rel="noopener noreferrer" aria-label={`Open the source record for ${entry.award} in a new tab`}>
-                    VIEW SOURCE RECORD <span aria-hidden="true">↗</span>
+                  <a
+                    className="aw__original"
+                    href={entry.externalUrl}
+                    target={entry.externalUrl.startsWith('#') ? undefined : '_blank'}
+                    rel={entry.externalUrl.startsWith('#') ? undefined : 'noopener noreferrer'}
+                    aria-label={entry.externalUrl.startsWith('#') ? `Jump to ${entry.award} section` : `Open the source record for ${entry.award} in a new tab`}
+                  >
+                    {entry.externalUrl.startsWith('#') ? 'VIEW RESEARCH ARCHIVE' : 'VIEW SOURCE RECORD'} <span aria-hidden="true">↗</span>
                   </a>
                   <button className="aw__inspect" type="button" data-aw-inspect>
                     INSPECT PROOF <span aria-hidden="true">↗</span>

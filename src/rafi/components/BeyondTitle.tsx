@@ -21,7 +21,7 @@ export default function BeyondTitle() {
                 className="bt__chapter-dot"
                 aria-hidden="true"
               ></span>
-              002
+              02
               <span className="bt__slash">/</span>
               BEYOND THE TITLE
             </span>
@@ -77,14 +77,16 @@ export default function BeyondTitle() {
               <div className="bt__intro-copy" data-bt-reveal>
                 <p className="bt__lead">
                   I'm <strong>Ashraful Islam</strong> —
-                  a final-year Computer Science &amp; Engineering undergraduate at CUET and an
-                  AI &amp; ML engineer focused on turning ambitious models into reliable production software.
+                  a final-year Computer Science &amp; Engineering undergraduate researcher at CUET (CGPA 3.52/4.00) focused on
+                  AI/ML research, scalable production systems, and technical mentoring.
                 </p>
 
                 <p>
-                  At <strong>Poridhi.io</strong>, I contribute
-                  as a Machine Learning &amp; DataOps Intern, engineering automated preprocessing pipelines and containerized FastAPI inference endpoints. Previously at
-                  <strong> Synesis IT PLC</strong>, I researched and developed NoteCheck — an AI banknote authentication system powered by Vision Transformers. My work bridges empirical research with scalable cloud delivery.
+                  Collaborating with faculty supervisors and peer teams at CUET, I have authored and co-authored <strong>7 research papers</strong> (5 accepted across IEEE &amp; international venues, 3 as first author) spanning Vision Transformers, Retrieval-Augmented Generation, Explainable AI, and IoT security — alongside my undergraduate thesis, <strong>BondhuAI-BN</strong> (a culturally-aware Bengali multi-agent RAG system).
+                </p>
+
+                <p>
+                  In industry, I work at <strong>Poridhi.io</strong> as a Machine Learning &amp; DataOps Intern engineering automated pipelines and containerized FastAPI inference endpoints, and during my industrial attachment at <strong>Synesis IT PLC</strong> I researched and shipped NoteCheck. Passionate about teaching and community impact, I author <a href="/NextGen-AI/" style={{ color: "var(--cream)", textDecoration: "underline", textUnderlineOffset: "3px" }}><strong>NextGen AI Docs</strong></a> — an open-source Bengali guide to AI Engineering, RAG, and MLOps — and organize tech seminars and academic mentoring at CUET.
                 </p>
               </div>
 
@@ -104,11 +106,10 @@ export default function BeyondTitle() {
                 >“</div>
 
                 <p>
-                  Real AI engineering isn't just training models in notebooks —
-                  it's taking them from <em>rigorous research</em> into resilient, low-latency production systems that solve real problems.
+                  Great AI work connects three disciplines — <em>rigorous empirical research</em>, reliable production engineering, and clear mentorship that helps the next wave of researchers build with confidence.
                 </p>
 
-                <span>THE MINDSET / RESEARCH TO PRODUCTION</span>
+                <span>THE MINDSET / RESEARCH · MENTORSHIP · PRODUCTION</span>
               </div>
 
               <div
@@ -126,15 +127,22 @@ export default function BeyondTitle() {
                   </span>
                 </div>
 
-                <a
-                  className="bt__intro-link"
-                  href="https://github.com/ashraf1600"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  EXPLORE THE WORK
-                  <span aria-hidden="true">↗</span>
-                </a>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "18px", alignItems: "center" }}>
+                  <a
+                    className="bt__intro-link"
+                    href="/NextGen-AI/"
+                  >
+                    NEXTGEN AI DOCS
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    className="bt__intro-link"
+                    href="#research"
+                  >
+                    RESEARCH ARCHIVE
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>

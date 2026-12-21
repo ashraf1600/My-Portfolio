@@ -135,6 +135,7 @@
 .cs__job-points li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; background: var(--red); }
 .cs__job-points strong { font-size: 15px; font-weight: 600; color: var(--cream); }
 .cs__job-points span { font-size: 14px; line-height: 1.5; color: var(--taupe); }
+.cs__job-action { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(228, 204, 175, .1); }
 
 /* projects -------------------------------------------------------- */
 .cs__filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
@@ -269,15 +270,41 @@
 }
 
 /* research -------------------------------------------------------- */
+.cs__thesis {
+  margin-bottom: 32px;
+  padding: clamp(22px, 3vw, 30px);
+  border-color: rgba(184, 94, 85, .45);
+  background: linear-gradient(135deg, rgba(80, 22, 21, .4), rgba(20, 11, 11, .92) 65%);
+}
+.cs__thesis-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.cs__thesis-kicker { font-size: 11.5px; font-weight: 700; letter-spacing: .2em; color: var(--red); }
+.cs__thesis-meta { font-size: 11.5px; font-weight: 600; letter-spacing: .16em; color: var(--taupe); }
+.cs__thesis-title { margin: 12px 0 0; font-family: var(--ui); font-weight: 600; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.38; color: var(--cream); max-width: 74ch; }
+.cs__thesis-summary { margin: 10px 0 16px; font-size: 15px; line-height: 1.65; color: var(--sand); max-width: 78ch; }
+
 .cs__papers { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--fine-rule); }
 .cs__paper { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-bottom: 1px solid rgba(228, 204, 175, .14); }
 .cs__paper-num { font-family: var(--serif); font-style: italic; font-size: 28px; line-height: 1; color: var(--red); }
-.cs__paper-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.cs__paper-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .cs__paper-venue { font-size: 13.5px; font-weight: 500; color: var(--sand); }
 .cs__paper-title { margin: 12px 0 0; max-width: 70ch; font-family: var(--ui); font-weight: 600; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.4; color: var(--cream); }
 .cs__paper-authors { margin: 8px 0 0; font-size: 14.5px; color: var(--taupe); }
 .cs__paper-authors strong { color: var(--cream); font-weight: 600; }
+.cs__paper-abstract { margin: 10px 0 0; max-width: 78ch; font-size: 14.5px; line-height: 1.65; color: var(--sand); }
 .cs__paper-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.cs__paper-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+
+.cs__role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cream);
+  border: 1px solid rgba(228, 204, 175, .32);
+  background: rgba(184, 94, 85, .18);
+}
 
 .cs__status { display: inline-flex; align-items: center; gap: 7px; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600; border: 1px solid; }
 .cs__status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }

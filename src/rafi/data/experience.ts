@@ -2,7 +2,7 @@
  * Experience content for Ashraful Islam.
  */
 export type ExperienceOrganization = {
-  id: 'datapulse' | 'boraq' | 'robotics' | 'poridhi' | 'synesis' | 'cuet';
+  id: 'datapulse' | 'boraq' | 'robotics' | 'poridhi' | 'synesis' | 'cuet' | 'nextgen';
   name: string;
   short: string;
   eyebrow: string;
@@ -13,6 +13,7 @@ export type ExperienceOrganization = {
   introduction: string;
   background: string;
   accent: string;
+  url?: { label: string; href: string };
   projects: { name: string; note: string; label?: string }[];
   progression?: { position: string; period: string }[];
 };
@@ -63,26 +64,46 @@ export const experienceOrganizations: ExperienceOrganization[] = [
   },
   {
     id: 'robotics',
-    name: 'CUET Research & Engineering',
+    name: 'CUET Research & Academic Mentoring',
     short: 'CUET LABS',
-    eyebrow: '03 / ACADEMIC & RESEARCH',
-    role: 'AI Researcher & Full-Stack Lead',
-    arrangement: 'UNIVERSITY',
+    eyebrow: '03 / ACADEMIC RESEARCH & MENTORING',
+    role: 'Undergraduate AI Researcher & Student Leader',
+    arrangement: 'UNIVERSITY · CUET',
     dates: 'JAN 2023 — PRESENT',
-    location: 'CUET · CHATTOGRAM, BANGLADESH',
-    introduction: 'Leading research initiatives across Computer Vision, RAG architectures, and cybersecurity, authoring 7 research papers for IEEE & international conferences while maintaining competitive programming excellence.',
+    location: 'CHATTOGRAM, BANGLADESH',
+    introduction: 'Conducting supervised AI/ML research with Dr. Mahfuzul Hoq Chowdhury and multi-author student teams across Computer Vision, RAG architectures, Explainable AI, and cybersecurity — authoring 7 papers (5 accepted, 3 first-author) while leading tech seminars and academic mentoring.',
     background: '/assets/experience/cuet.webp',
     accent: '#69E49C',
     projects: [
-      { name: '7 Research Publications', note: 'Accepted at IEEE SPICSCON, OMLET, ICCPCT, QPAIN, etc.', label: '7 PAPERS' },
-      { name: 'CliniSync Healthcare Platform', note: 'AWS CloudFront, PostgreSQL GiST exclusion & FastAPI', label: 'AWS' },
-      { name: 'Codeforces Specialist', note: 'Active competitive programmer with rating 1450+', label: '1450+' },
-      { name: 'Flembe Essence Client Store', note: 'Live production client e-commerce platform with DRF', label: 'CLIENT LIVE' },
+      { name: '7 Research Papers (5 Accepted)', note: 'Accepted at IEEE ICDSBS, IEEE OMLET (×2), ICCPCT & IEEE QPAIN 2026', label: '5 ACCEPTED' },
+      { name: 'Undergraduate Thesis: BondhuAI-BN', note: 'Culturally-aware Bengali mental health support via Scoped Multi-Agent RAG & LoRA', label: 'THESIS' },
+      { name: 'Supervisor & Team Coordination', note: 'End-to-end literature review, experimental design, SHAP/ablation analysis & IEEE writing' },
+      { name: 'Academic Mentoring & Tech Seminars', note: 'General Secretary (Cox’s Bazar Student Forum, CUET) — seminars & peer mentoring', label: 'MENTORING' },
     ],
     progression: [
       { position: 'B.Sc. CSE Undergraduate', period: 'JAN 2023' },
-      { position: 'Competitive Programmer (Specialist)', period: '2024 — 2025' },
-      { position: 'Lead AI Researcher & Intern', period: '2025 — PRESENT' },
+      { position: 'General Secretary & Peer Mentor', period: '2024 — PRESENT' },
+      { position: 'Lead Undergraduate AI Researcher', period: '2025 — PRESENT' },
+    ],
+  },
+  {
+    id: 'nextgen',
+    name: 'NextGen AI — Open-Source Bengali Curriculum',
+    short: 'NEXTGEN AI',
+    eyebrow: '04 / TEACHING & TECHNICAL AUTHORING',
+    role: 'Founder, Technical Author & Educator',
+    arrangement: 'OPEN-SOURCE · BANGLA / EN',
+    dates: '2025 — PRESENT',
+    location: 'ONLINE · OPEN ACCESS',
+    introduction: 'Created and maintain NextGen AI Docs — a structured Bengali learning platform designed to help aspiring engineers and student researchers master modern AI/ML, RAG, Agentic AI, MLOps, and backend development through clear conceptual breakdowns and working code.',
+    background: '/assets/experience/cuet.webp',
+    accent: '#dfaa8d',
+    url: { label: 'Explore NextGen AI Docs', href: '/NextGen-AI/' },
+    projects: [
+      { name: 'LLM & Orchestration Guides', note: 'Hands-on comparisons & code tutorials for LangChain, LlamaIndex, and LangGraph', label: 'GENAI' },
+      { name: 'RAG & MLOps Curriculum', note: 'Step-by-step architecture guides from retrieval fundamentals to Dockerized pipelines' },
+      { name: 'Django REST Project Track', note: 'End-to-end API engineering walkthrough from APIView to ModelViewSet' },
+      { name: 'AI/ML Interview & Concept Prep', note: 'Structured Q&A modules covering ML fundamentals, RAG, and Agentic workflows', label: 'EDUCATION' },
     ],
   },
 ];

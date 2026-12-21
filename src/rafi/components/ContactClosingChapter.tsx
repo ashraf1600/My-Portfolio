@@ -33,9 +33,9 @@ const year = new Date().getFullYear();
         </h2>
       </div>
       <div className="rc__manifesto-bottom">
-        <p>From a striking website to a complex software system, I love turning ambitious ideas into work that <em>actually ships.</em> Tell me what you’re building.</p>
-        <a className="rc__main-cta" href={projectHref} aria-label={`Start a project inquiry by email to ${contact.email}`}>
-          <span className="rc__main-cta-copy"><small>YOUR NEXT PROJECT</small><b>LET’S TALK</b></span>
+        <p>Whether it's AI/ML research collaboration, thesis mentoring, technical instruction, or a production ML system, I love turning ambitious ideas into work that <em>actually matters.</em></p>
+        <a className="rc__main-cta" href={projectHref} aria-label={`Start a conversation by email to ${contact.email}`}>
+          <span className="rc__main-cta-copy"><small>RESEARCH · MENTORING · ENGINEERING</small><b>LET’S TALK</b></span>
           <span className="rc__main-cta-icon" aria-hidden="true">↗</span>
         </a>
       </div>
@@ -68,17 +68,28 @@ const year = new Date().getFullYear();
         </button>
       </div>
       <div className="rc__channel-list" aria-label="Social profiles">
-        {contact.socials.map((social) => (
-          <a href={social.url} className="rc__social" data-contact-channel={social.platform} target="_blank" rel="noopener noreferrer" aria-label={`Open ${social.platform} profile in a new tab`}>
-            <span className="rc__social-index">{social.number}</span>
-            <span className="rc__social-content">
-              <strong>{social.platform}</strong>
-              <small>{social.handle}</small>
-            </span>
-            <span className="rc__social-note">{social.caption}</span>
-            <span className="rc__social-arrow" aria-hidden="true">↗</span>
-          </a>
-        ))}
+        {contact.socials.map((social) => {
+          const isExternal = social.url.startsWith('http');
+          return (
+            <a
+              key={social.id}
+              href={social.url}
+              className="rc__social"
+              data-contact-channel={social.platform}
+              target={isExternal ? '_blank' : undefined}
+              rel={isExternal ? 'noopener noreferrer' : undefined}
+              aria-label={isExternal ? `Open ${social.platform} profile in a new tab` : `Open ${social.platform}`}
+            >
+              <span className="rc__social-index">{social.number}</span>
+              <span className="rc__social-content">
+                <strong>{social.platform}</strong>
+                <small>{social.handle}</small>
+              </span>
+              <span className="rc__social-note">{social.caption}</span>
+              <span className="rc__social-arrow" aria-hidden="true">↗</span>
+            </a>
+          );
+        })}
       </div>
       <div className="rc__directory-foot">
         <div className="rc__current-channel"><span className="rc__channel-pulse"></span> <span data-contact-channel-label>YOUR MOVE / I’M LISTENING</span></div>

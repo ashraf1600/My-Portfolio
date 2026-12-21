@@ -13,28 +13,28 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'ai-ml',
     short: 'AI / ML',
-    title: 'Machine Learning & DataOps',
-    subtitle: 'From exploratory modeling to robust production pipelines.',
-    note: 'Deep Learning, computer vision models, and automated DataOps workflows.',
-    skills: ['PyTorch', 'Vision Transformer (ViT)', 'OpenCV', 'Scikit-Learn', 'TensorFlow', 'XGBoost', 'Optuna', 'SMOTE-Tomek', 'SHAP (Explainable AI)', 'Pandas', 'NumPy'],
+    title: 'Machine Learning & Research',
+    subtitle: 'From experimental design and ablation studies to production pipelines.',
+    note: 'Deep Learning, computer vision, explainability, and rigorous research methodology.',
+    skills: ['PyTorch', 'Vision Transformer (ViT)', 'OpenCV', 'Scikit-Learn', 'TensorFlow', 'XGBoost', 'Optuna', 'SMOTE-Tomek', 'SHAP (Explainable AI)', 'Ablation & Error Analysis', 'LaTeX / IEEE Writing', 'Pandas', 'NumPy'],
     kind: 'cv'
   },
   {
     id: 'genai',
     short: 'GENAI & RAG',
     title: 'Generative AI & Agentic Systems',
-    subtitle: 'Intelligent reasoning, grounded retrieval, and LLM automation.',
-    note: 'Architectures for autonomous agents and retrieval-augmented generation.',
-    skills: ['LangChain', 'LangGraph', 'Gemini API', 'RAG Pipelines', 'Vector Databases', 'Prompt Engineering', 'Passage Attribution', 'Multi-Agent Workflows'],
+    subtitle: 'Intelligent reasoning, grounded retrieval, fine-tuning, and LLM automation.',
+    note: 'Architectures for autonomous agents, LoRA fine-tuning, and retrieval-augmented generation.',
+    skills: ['LangChain', 'LangGraph', 'LoRA Fine-Tuning', 'Hugging Face', 'RAG Pipelines', 'FAISS / Chroma', 'Gemini API', 'Prompt Engineering', 'Passage Attribution', 'Multi-Agent Workflows'],
     kind: 'cv'
   },
   {
     id: 'backend',
     short: 'BACKEND & CLOUD',
     title: 'Backend Engineering & MLOps',
-    subtitle: 'Low-latency APIs, distributed data, and cloud infrastructure.',
-    note: 'Microservices, database concurrency, and containerized deployments.',
-    skills: ['FastAPI', 'Django & DRF', 'Docker', 'PostgreSQL', 'AWS CloudFront', 'AWS S3', 'Redis', 'CI/CD Pipelines', 'REST API Design', 'JWT Security'],
+    subtitle: 'Low-latency APIs, experiment tracking, and cloud infrastructure.',
+    note: 'Microservices, MLflow tracking, database concurrency, and containerized deployments.',
+    skills: ['FastAPI', 'Django & DRF', 'Docker', 'MLflow', 'PostgreSQL', 'AWS CloudFront', 'AWS S3', 'Redis', 'CI/CD Pipelines', 'REST API Design', 'JWT Security'],
     kind: 'cv'
   },
   {

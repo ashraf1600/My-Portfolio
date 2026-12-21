@@ -257,10 +257,10 @@ export default function Home() {
 
                     <span className="hero__role-copy">
                       <strong>
-                        AI RESEARCHER<br />
-                        &amp; FULL STACK
+                        AI RESEARCHER &amp;<br />
+                        TECH AUTHOR
                       </strong>
-                      <small>CUET · 7 PAPERS</small>
+                      <small>CUET · 7 PAPERS · NEXTGEN AI</small>
                     </span>
                   </li>
                 </ol>
@@ -287,9 +287,9 @@ export default function Home() {
                 </div>
 
                 <p className="hero__profession">
-                  AI ENGINEER
+                  AI RESEARCHER
                   <span aria-hidden="true">/</span>
-                  MLOPS &amp; FULL STACK
+                  MLOPS ENGINEER &amp; EDUCATOR
                 </p>
               </div>
 
@@ -335,7 +335,7 @@ export default function Home() {
             >
               <span className="hero__bottom-folio">
                 <i aria-hidden="true"></i>
-                001
+                01
                 <span className="hero__bottom-slash">/</span>
                 INTRODUCTION
               </span>

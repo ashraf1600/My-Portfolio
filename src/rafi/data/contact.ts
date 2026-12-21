@@ -22,12 +22,12 @@ export const contact = {
       caption: 'CODE & OPEN SOURCE',
     },
     {
-      id: 'scholar',
+      id: 'nextgen-docs',
       number: '03',
-      platform: 'GOOGLE SCHOLAR',
-      handle: 'ASHRAFUL ISLAM',
-      url: 'https://scholar.google.com/citations?user=ashraf1600',
-      caption: 'PEER-REVIEWED RESEARCH',
+      platform: 'NEXTGEN AI DOCS',
+      handle: 'BANGLA AI & ML GUIDE',
+      url: '/NextGen-AI/',
+      caption: 'TEACHING & CURRICULUM',
     },
     {
       id: 'codeforces',

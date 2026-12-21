@@ -14,11 +14,19 @@ export type ResearchRecord = {
   statusDetail: string;
   abstract: string;
   authors?: string;
+  firstAuthor?: boolean;
   tags: string[];
   cover: string;
   accent: string;
   index: string;
   links: ResearchLink[];
+};
+
+export const undergraduateThesis = {
+  title: 'BondhuAI-BN: Culturally-Aware Bengali Mental Health Support via Scoped Multi-Agent RAG with Domain-Adaptive Fine-Tuning',
+  institution: 'Department of CSE, Chittagong University of Engineering & Technology (CUET)',
+  summary: 'Architects a multi-agent counseling support framework combining intent routing, empathetic response synthesis, safety guardrails, domain-adaptive LoRA fine-tuning on open-source LLMs, and scoped vector retrieval to reduce hallucinations.',
+  tags: ['Multi-Agent RAG', 'LoRA Fine-Tuning', 'LangGraph', 'Bengali NLP', 'Safety Guardrails'],
 };
 
 export const researchRecords: ResearchRecord[] = [
@@ -30,17 +38,16 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'IOT SECURITY & XAI',
     venue: 'IEEE 2026 3rd International Conference on Data Science and Business Systems (ICDSBS 2026)',
     year: '2026',
-    status: 'ACCEPTED FOR PUBLICATION',
+    status: 'Accepted · IEEE ICDSBS 2026',
     statusKind: 'accepted',
     statusDetail: 'Accepted for presentation and IEEE Xplore proceedings publication at ICDSBS 2026.',
     abstract: 'Proposes an explainable ensemble voting classifier for detecting sophisticated cyber attacks in highly imbalanced IoT network environments. Combines diverse base learners with dynamic class-balancing and utilizes SHAP (SHapley Additive exPlanations) to interpret model decisions on critical minority attack vectors.',
     authors: 'Ashraful Islam · Towhidul Islam · Dr. Mahfuzulhoq Chowdhury',
+    firstAuthor: true,
     tags: ['IoT Security', 'Explainable AI (XAI)', 'Ensemble Classifier', 'SHAP', 'Cybersecurity'],
     cover: '/assets/research/iot-cyber-attack.webp',
     accent: '#dfaa8d',
-    links: [
-      { label: 'VIEW SCHOLAR PROFILE', url: 'https://scholar.google.com/citations?user=ashraf1600', note: 'Google Scholar profile record' }
-    ],
+    links: [],
   },
   {
     id: 'ccmk-rag',
@@ -50,7 +57,7 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'GENAI & LLMOPS',
     venue: 'IEEE OMLET 2026',
     year: '2026',
-    status: 'ACCEPTED · IEEE OMLET 2026',
+    status: 'Accepted · IEEE OMLET 2026',
     statusKind: 'accepted',
     statusDetail: 'Accepted at IEEE OMLET 2026. Introduces novel cryptographic and semantic watermarking for provenance tracing in LLMs.',
     abstract: 'Introduces a content-conditioned multi-key watermarking framework specifically formulated for granular passage-level attribution in Retrieval-Augmented Generation. Enables high-precision recovery of source provenance in LLM outputs while preserving semantic fidelity and language naturalness.',
@@ -58,9 +65,7 @@ export const researchRecords: ResearchRecord[] = [
     tags: ['RAG', 'Watermarking', 'Passage Attribution', 'LLMOps', 'Information Retrieval'],
     cover: '/assets/research/ccmk-rag.webp',
     accent: '#edbb92',
-    links: [
-      { label: 'VIEW SCHOLAR PROFILE', url: 'https://scholar.google.com/citations?user=ashraf1600', note: 'Google Scholar profile record' }
-    ],
+    links: [],
   },
   {
     id: 'banknote-vit',
@@ -70,16 +75,18 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'COMPUTER VISION & VIT',
     venue: 'International Conference on Circuit Power & Computing Technologies (ICCPCT-2026)',
     year: '2026',
-    status: 'ACCEPTED FOR PUBLICATION',
+    status: 'Accepted · ICCPCT 2026',
     statusKind: 'accepted',
     statusDetail: 'Accepted for presentation and proceedings publication at ICCPCT 2026. Powers the NoteCheck industry system.',
     abstract: 'Fine-tunes a Data-efficient Image Transformer (DeiT-Tiny) architecture coupled with bilateral edge extraction and homography rectification to discriminate micro-print, watermark fidelity, and intaglio ink patterns on Bangladeshi banknotes with ~97.88% accuracy.',
     authors: 'Ashraful Islam · Dr. Mahfuzulhoq Chowdhury · Towhidul Islam',
+    firstAuthor: true,
     tags: ['Vision Transformer', 'DeiT', 'Counterfeit Detection', 'PyTorch', 'OpenCV'],
     cover: '/assets/research/banknote-vit.webp',
     accent: '#c99195',
     links: [
-      { label: 'VIEW LIVE SYSTEM (NOTECHECK)', url: 'https://notecheck-frontend.onrender.com/', note: 'Production web application' }
+      { label: 'Live System (NoteCheck)', url: 'https://notecheck-frontend.onrender.com/', note: 'Production web application' },
+      { label: 'GitHub Repository', url: 'https://github.com/CUET-Synesis-IT/NoteCheck', note: 'Open-source implementation' },
     ],
   },
   {
@@ -90,7 +97,7 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'DOMAIN-SPECIFIC RAG',
     venue: 'IEEE OMLET 2026',
     year: '2026',
-    status: 'ACCEPTED · IEEE OMLET 2026',
+    status: 'Accepted · IEEE OMLET 2026',
     statusKind: 'accepted',
     statusDetail: 'Accepted at IEEE OMLET 2026. Comprehensive comparative evaluation on Bangladesh Labour Law retrieval benchmarks.',
     abstract: 'Examines hierarchical and section-aware retrieval strategies for domain-specific statutory legal QA. Demonstrates that preserving structural section context within vector indices significantly minimizes statutory hallucination compared to naive dense embedding baselines.',
@@ -98,9 +105,7 @@ export const researchRecords: ResearchRecord[] = [
     tags: ['Legal NLP', 'Section-Aware RAG', 'LangChain', 'Dense Retrieval', 'Evaluation'],
     cover: '/assets/research/labour-law-rag.webp',
     accent: '#c8a5a9',
-    links: [
-      { label: 'VIEW SCHOLAR PROFILE', url: 'https://scholar.google.com/citations?user=ashraf1600', note: 'Google Scholar profile record' }
-    ],
+    links: [],
   },
   {
     id: 'traffic-violation-shap',
@@ -110,7 +115,7 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'INTELLIGENT MOBILITY & XAI',
     venue: '2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)',
     year: '2026',
-    status: 'COPYRIGHT CONFIRMED · IEEE',
+    status: 'Copyright Confirmed · IEEE QPAIN',
     statusKind: 'accepted',
     statusDetail: 'IEEE Copyright completed and confirmed for publication in QPAIN 2026 proceedings.',
     abstract: 'Formulates a multi-tiered stacking ensemble incorporating gradient boosted decision trees and deep tabular models to forecast traffic infractions. Couples granular SHAP feature attribution to surface temporal, geospatial, and demographic risk drivers for urban traffic management.',
@@ -118,9 +123,7 @@ export const researchRecords: ResearchRecord[] = [
     tags: ['Traffic Analytics', 'Stacking Ensemble', 'SHAP Analysis', 'Explainable AI'],
     cover: '/assets/research/traffic-violation-shap.webp',
     accent: '#d29d67',
-    links: [
-      { label: 'VIEW SCHOLAR PROFILE', url: 'https://scholar.google.com/citations?user=ashraf1600', note: 'Google Scholar profile record' }
-    ],
+    links: [],
   },
   {
     id: 'tax-fraud-optuna',
@@ -130,7 +133,7 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'FINANCIAL AI & FRAUD DETECTION',
     venue: '1st International Conference on Next-Generation Electrical & Electronics, Computer Systems, and Technologies (iCONEECT 2026)',
     year: '2026',
-    status: 'UNDER PEER REVIEW',
+    status: 'Under Review · iCONEECT 2026',
     statusKind: 'submitted',
     statusDetail: 'Submitted to iCONEECT 2026. Features automated Bayesian optimization with Optuna and SMOTE-Tomek resampling.',
     abstract: 'Addresses severe imbalance in enterprise tax filing data using a synchronized SMOTE-Tomek resampling technique and Optuna hyperparameter exploration. Deploys a two-layer stacking architecture with SHAP force plots to facilitate transparent financial fraud auditing.',
@@ -138,9 +141,7 @@ export const researchRecords: ResearchRecord[] = [
     tags: ['Fraud Detection', 'Stacking Classifier', 'SMOTE-Tomek', 'Optuna', 'SHAP'],
     cover: '/assets/research/tax-fraud-optuna.webp',
     accent: '#b6a8c6',
-    links: [
-      { label: 'VIEW SCHOLAR PROFILE', url: 'https://scholar.google.com/citations?user=ashraf1600', note: 'Google Scholar profile record' }
-    ],
+    links: [],
   },
   {
     id: 'face-morphing-vit',
@@ -150,11 +151,12 @@ export const researchRecords: ResearchRecord[] = [
     domain: 'BIOMETRIC SECURITY & DL',
     venue: 'Working Manuscript / Target Journal (2026)',
     year: '2026',
-    status: 'ACTIVE INVESTIGATION',
+    status: 'In Progress · Manuscript',
     statusKind: 'ongoing',
     statusDetail: 'Working manuscript in final preparation with Dr. Mahfuzulhoq Chowdhury and collaborators.',
     abstract: 'Investigates biometric face morphing vulnerability in automated border control systems. Synthesizes high-frequency texture anomalies extracted via Xception with long-range contextual attention vectors from a Vision Transformer across a novel 10-channel forensic representation.',
     authors: 'Ashraful Islam · Towhidul Islam · Dr. Mahfuzulhoq Chowdhury',
+    firstAuthor: true,
     tags: ['Face Morphing', 'Vision Transformer', 'Xception', 'Forensics', 'Deep Learning'],
     cover: '/assets/research/face-morphing-vit.webp',
     accent: '#e28d84',

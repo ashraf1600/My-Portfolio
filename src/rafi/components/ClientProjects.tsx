@@ -72,7 +72,7 @@ export default function ClientProjects() {
           </button>
         </div>
         <div className="cp__story-foot" data-cp-reveal>
-          <span>WWW.{client.domain.toUpperCase()}</span>
+          <span>{client.domain.toUpperCase()}</span>
           <span>VIEW THE EVIDENCE / 01</span>
         </div>
       </div>

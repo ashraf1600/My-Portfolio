@@ -5,7 +5,7 @@ import flembeContact from "../../assets/work_logo/flembe/contact.webp";
 import clinisyncBooking from "../../assets/work_logo/clinisync_booking.webp";
 import clinisyncTracker from "../../assets/work_logo/clinisync_tracker.webp";
 import { selectedProjects, type ProjectGroup } from "../data/selectedProjects";
-import { researchRecords } from "../data/research";
+import { researchRecords, undergraduateThesis } from "../data/research";
 import { experienceOrganizations } from "../data/experience";
 import { skillGroups } from "../data/skillAtlas";
 
@@ -54,8 +54,14 @@ export function CleanExperience() {
   return (
     <section className="cs" id="experience" aria-labelledby="cs-exp-title">
       <div className="cs__wrap">
-        <Folio index="04" label="EXPERIENCE" right="WHERE I'VE WORKED" />
-        <Head id="cs-exp-title" eyebrow="INDUSTRY & RESEARCH" title="EXPERIENCE" em="so far." />
+        <Folio index="04" label="EXPERIENCE" right="INDUSTRY · RESEARCH · MENTORING" />
+        <Head
+          id="cs-exp-title"
+          eyebrow="INDUSTRY, RESEARCH &amp; MENTORING"
+          title="EXPERIENCE"
+          em="so far."
+          intro="Combining production ML &amp; DataOps engineering, supervised academic research at CUET, and open-source AI education in Bangla."
+        />
         <ol className="cs__jobs">
           {experienceOrganizations.map((org) => (
             <li key={org.id} className="cs__job">
@@ -76,6 +82,13 @@ export function CleanExperience() {
                     </li>
                   ))}
                 </ul>
+                {org.url && (
+                  <div className="cs__job-action">
+                    <a className="cs__btn cs__btn--solid" href={org.url.href}>
+                      {org.url.label} <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                )}
               </article>
             </li>
           ))}
@@ -283,33 +296,53 @@ function Authors({ text }: { text?: string }) {
 
 export function CleanResearch() {
   const accepted = researchRecords.filter((r) => r.statusKind === "accepted").length;
+  const firstAuthorCount = researchRecords.filter((r) => r.firstAuthor).length;
   return (
     <section className="cs" id="research" aria-labelledby="cs-research-title">
       <div className="cs__wrap">
-        <Folio index="06" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${accepted} ACCEPTED`} />
+        <Folio index="06" label="RESEARCH" right={`${researchRecords.length} PAPERS · ${accepted} ACCEPTED · ${firstAuthorCount} FIRST-AUTHOR`} />
         <Head
           id="cs-research-title"
-          eyebrow="PUBLICATIONS"
+          eyebrow="PUBLICATIONS &amp; THESIS"
           title="RESEARCH"
           em="papers."
-          intro={`${researchRecords.length} papers on Vision Transformers, retrieval-augmented generation, explainable ML and IoT security — ${accepted} accepted at IEEE and international conferences in 2026.`}
+          intro={`${researchRecords.length} papers on Vision Transformers, retrieval-augmented generation, explainable ML and IoT security — ${accepted} accepted across IEEE and international conferences in 2026 (${firstAuthorCount} as first author), conducted under faculty supervision at CUET.`}
         />
+
+        <article className="cs__card cs__thesis" aria-label="Undergraduate Thesis">
+          <div className="cs__thesis-top">
+            <span className="cs__thesis-kicker">UNDERGRADUATE THESIS · CUET CSE</span>
+            <span className="cs__thesis-meta">MULTI-AGENT RAG &amp; DOMAIN-ADAPTIVE FINE-TUNING</span>
+          </div>
+          <h3 className="cs__thesis-title">{undergraduateThesis.title}</h3>
+          <p className="cs__thesis-summary">{undergraduateThesis.summary}</p>
+          <Chips items={undergraduateThesis.tags} />
+        </article>
+
         <ol className="cs__papers">
           {researchRecords.map((r) => (
             <li key={r.id} className="cs__paper">
               <span className="cs__paper-num">{r.index}</span>
               <div>
                 <div className="cs__paper-meta">
-                  <span className={`cs__status cs__status--${r.statusKind}`}>{statusText[r.statusKind]}</span>
+                  <span className={`cs__status cs__status--${r.statusKind}`}>
+                    {r.status.includes("Copyright Confirmed") ? "Copyright Confirmed" : statusText[r.statusKind]}
+                  </span>
+                  {r.firstAuthor && <span className="cs__role-badge">First Author</span>}
                   <span className="cs__paper-venue">{r.venue}</span>
                 </div>
                 <h3 className="cs__paper-title">{r.title}</h3>
                 <Authors text={r.authors} />
+                <p className="cs__paper-abstract">{r.abstract}</p>
                 <div className="cs__paper-foot">
                   <Chips items={r.tags.slice(0, 4)} />
-                  {r.links.filter((l) => !l.url.includes("scholar.google")).map((l) => (
-                    <a key={l.url} className="cs__link" href={l.url} {...ext}>{titleCase(l.label)} ↗</a>
-                  ))}
+                  {r.links.length > 0 && (
+                    <div className="cs__paper-links">
+                      {r.links.map((l) => (
+                        <a key={l.url} className="cs__link" href={l.url} {...ext}>{l.label} ↗</a>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </div>
             </li>
@@ -384,15 +417,15 @@ export function CleanSkills() {
 const schools = [
   {
     period: "2023 — Now",
-    level: "University · Current",
+    level: "University · Final Year",
     school: "Chittagong University of Engineering & Technology (CUET)",
-    detail: "B.Sc. in Computer Science & Engineering · Final-year undergraduate researcher with 7 publications",
+    detail: "B.Sc. in Computer Science & Engineering · CGPA 3.52 / 4.00 (122 Credits) · 7 research papers · Thesis: BondhuAI-BN · General Secretary, Cox's Bazar Student Forum (tech seminars & academic mentoring)",
   },
   {
     period: "2019 — 2021",
     level: "Higher Secondary",
     school: "Dhaka City College",
-    detail: "Higher Secondary Certificate (HSC), Science · GPA 5.00",
+    detail: "Higher Secondary Certificate (HSC), Science · GPA 5.00 / 5.00",
   },
   {
     period: "2017 — 2019",

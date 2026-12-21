@@ -6,7 +6,7 @@ export const featuredClient = {
   number: '001',
   name: 'FLEMBE ESSENCE',
   classification: 'CLIENT PROJECT / BOUTIQUE FASHION & JEWELLERY',
-  domain: 'flembe-essence.onrender.com',
+  domain: 'flembe-essence-frontend.onrender.com',
   url: 'https://flembe-essence-frontend.onrender.com/',
   image: '/assets/client-projects/flembe-essence-showcase.webp',
   original: '/assets/client-projects/flembe-essence-showcase.webp',

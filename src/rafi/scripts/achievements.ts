@@ -100,10 +100,20 @@ if (root) {
     dialogNote.textContent = `${entry.issuer} · ${entry.date} · ${entry.note}`;
     dialogNumber.textContent = entry.number;
     dialogLink.href = entry.externalUrl;
+    if (entry.externalUrl.startsWith('#')) {
+      dialogLink.removeAttribute('target');
+      dialogLink.removeAttribute('rel');
+    } else {
+      dialogLink.target = '_blank';
+      dialogLink.rel = 'noopener noreferrer';
+    }
     dialog.showModal();
     close.focus();
   }
   root.querySelectorAll<HTMLButtonElement>('[data-aw-zoom],[data-aw-inspect]').forEach(button => button.addEventListener('click', () => openProof(button)));
+  dialogLink.addEventListener('click', () => {
+    if (dialogLink.getAttribute('href')?.startsWith('#')) dialog.close();
+  });
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => { lastFocused?.focus(); lastFocused = null; dialogImage.removeAttribute('src'); });
