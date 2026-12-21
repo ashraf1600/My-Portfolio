@@ -421,7 +421,7 @@ const schools = [
     period: "2023 — Now",
     level: "University · Final Year",
     school: "Chittagong University of Engineering & Technology (CUET)",
-    detail: "B.Sc. in Computer Science & Engineering · CGPA 3.52 / 4.00 (122 Credits) · 7 research papers · Thesis: BondhuAI-BN · General Secretary, Cox's Bazar Student Forum (tech seminars & academic mentoring)",
+    detail: "B.Sc. in Computer Science & Engineering · CGPA 3.52 / 4.00 (122 Credits) · 6 research papers (3 IEEE Xplore published) · Thesis: BondhuAI-BN · General Secretary, Cox's Bazar Student Forum (tech seminars & academic mentoring)",
   },
   {
     period: "2019 — 2021",

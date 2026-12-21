@@ -260,7 +260,7 @@ export default function Home() {
                         AI RESEARCHER &amp;<br />
                         TECH AUTHOR
                       </strong>
-                      <small>CUET · 7 PAPERS · NEXTGEN AI</small>
+                      <small>CUET · 6 PAPERS · NEXTGEN AI</small>
                     </span>
                   </li>
                 </ol>
