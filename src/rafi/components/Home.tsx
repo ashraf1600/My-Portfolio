@@ -161,10 +161,10 @@ export default function Home() {
                 <div className="hero__masthead-mask">
                   <p className="hero__masthead" data-enter="headline">
                     <span className="hero__masthead-pre">
-                      AI RESEARCH
+                      AI ENGINEERING &amp; MLOPS
                     </span>
                     <span className="hero__masthead-core">
-                      &amp; MLOPS
+                      RESEARCH
                     </span>
                   </p>
                 </div>
@@ -289,7 +289,7 @@ export default function Home() {
                 <p className="hero__profession">
                   AI RESEARCHER
                   <span aria-hidden="true">/</span>
-                  MLOPS ENGINEER &amp; EDUCATOR
+                  AI ENGINEER &amp; MLOPS
                 </p>
               </div>
 
