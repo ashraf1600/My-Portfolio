@@ -86,7 +86,7 @@ export default function BeyondTitle() {
                 </p>
 
                 <p>
-                  In industry, I work at <strong>Poridhi.io</strong> as a Machine Learning &amp; DataOps Intern engineering automated pipelines and containerized FastAPI inference endpoints, and during my industrial attachment at <strong>Synesis IT PLC</strong> I researched and shipped NoteCheck. Passionate about teaching and community impact, I author <a href="/NextGen-AI/" style={{ color: "var(--cream)", textDecoration: "underline", textUnderlineOffset: "3px" }}><strong>NextGen AI Docs</strong></a> — an open-source Bengali guide to AI Engineering, RAG, and MLOps — and organize tech seminars and academic mentoring at CUET.
+                  In industry, I work at <strong>Poridhi.io</strong> as a Machine Learning &amp; DataOps Intern engineering automated pipelines and containerized FastAPI inference endpoints, and during my industrial attachment at <strong>Synesis IT PLC</strong> I researched and shipped NoteCheck. Passionate about teaching and community impact, I serve as a <strong>Machine Learning Instructor at IEEE Student Chapter, CUET</strong>, author <a href="/NextGen-AI/" style={{ color: "var(--cream)", textDecoration: "underline", textUnderlineOffset: "3px" }}><strong>NextGen AI Docs</strong></a> — an open-source Bengali guide to AI Engineering, RAG, and MLOps — and organize tech seminars and academic mentoring at CUET.
                 </p>
               </div>
 
