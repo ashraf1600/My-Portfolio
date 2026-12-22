@@ -25,7 +25,7 @@ export const experienceOrganizations: ExperienceOrganization[] = [
     short: 'PORIDHI.IO',
     eyebrow: '01 / INDUSTRY EXPERIENCE',
     role: 'Machine Learning & DataOps Intern',
-    arrangement: 'HYBRID / ONSITE',
+    arrangement: 'REMOTE',
     dates: 'AUG 2026 — PRESENT',
     location: 'DHAKA, BANGLADESH',
     introduction: 'Engineering scalable DataOps pipelines for automated data ingestion, quality validation, and feature preprocessing while architecting containerized FastAPI inference microservices and Agentic AI workflows.',
