@@ -10,7 +10,7 @@ export const contact = {
       number: '01',
       platform: 'LINKEDIN',
       handle: 'ASHRAFUL ISLAM',
-      url: 'https://www.linkedin.com/in/ashraful-islam-a31268226/',
+      url: 'https://www.linkedin.com/in/ashraful-islam1600/',
       caption: 'WORK & COLLABORATIONS',
     },
     {
