@@ -293,8 +293,6 @@ a:focus-visible,summary:focus-visible { outline: 2px solid var(--cream); outline
 @media (prefers-reduced-motion: reduce) {
  *,*::before,*::after { animation-duration:.001ms !important;animation-delay:0ms !important; transition-duration:.001ms !important;scroll-behavior:auto !important; }
  .hero__portrait-depth,.hero__masthead-depth,.hero__orb-depth {transform:none;}
- .hero__portrait-depth {transform:translateX(-50%);}
- .hero__masthead-depth {transform:translateX(-50%);}
  .hero__orb-reveal {transform:translateX(-50%);}
  .hero__nameplate {transform:translateX(-50%);}
  .hero__scroll-motif {animation:none;}
