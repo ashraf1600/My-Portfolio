@@ -1,0 +1,211 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[left=0.52in,right=0.52in,top=0.42in,bottom=0.42in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\usepackage{fontawesome5}
+
+% Colors
+\definecolor{primary}{HTML}{0b4f9c}
+\definecolor{charcoal}{HTML}{222222}
+\definecolor{subtext}{HTML}{444444}
+\definecolor{accent}{HTML}{1b6b3a}
+
+% Section format
+\titleformat{\section}{
+  \vspace{-4pt}\raggedright\large\bfseries\color{primary}
+}{}{0em}{\uppercase}[\color{primary}\titlerule \vspace{-2pt}]
+
+\newcommand{\experienceEntry}[5]{
+  \vspace{2.5pt}
+  \noindent\textbf{\normalsize #1} \hfill \textbf{\small #2} \\
+  \noindent\textit{\small #3} \hfill \textit{\small #4}
+  \begin{itemize}[leftmargin=12pt, topsep=1pt, itemsep=1.2pt, parsep=0pt]
+    #5
+  \end{itemize}
+}
+
+\newcommand{\projectEntry}[4]{
+  \vspace{2.5pt}
+  \noindent\textbf{\color{primary}#1} \hfill \href{#3}{\color{primary}\textbf{\faGithub~GitHub}} \\
+  \noindent\textit{\footnotesize #2}
+  \begin{itemize}[leftmargin=12pt, topsep=1pt, itemsep=1.2pt, parsep=0pt]
+    #4
+  \end{itemize}
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    {\Huge \textbf{Ashraful Islam}} \\[4pt]
+    \small \textbf{\color{charcoal}AI/ML Researcher $|$ Research Mentor \& Technical Educator $|$ Machine Learning \& MLOps Engineer} \\[3pt]
+    \small
+    \faMapMarker*~Chittagong / Dhaka, Bangladesh \ $|$ \
+    \faPhone*~+8801935188137 \ $|$ \
+    \faEnvelope~\href{mailto:ashrafdcc1502@gmail.com}{ashrafdcc1502@gmail.com} \\[2pt]
+    \faLinkedin~\href{https://www.linkedin.com/in/ashraful-islam-a31268226/}{linkedin.com/in/ashraful-islam} \ $|$ \
+    \faGithub~\href{https://github.com/ashraf1600}{github.com/ashraf1600} \ $|$ \
+    \faGlobe~\href{https://my-portfolio-six-rho-oi8o5wsv8i.vercel.app/}{Portfolio} \ $|$ \
+    \faBookOpen~\href{https://my-portfolio-six-rho-oi8o5wsv8i.vercel.app/NextGen-AI/}{NextGen AI Docs (Bangla)}
+\end{center}
+
+\vspace{-6pt}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{
+Final-year \textbf{B.Sc. in CSE} undergraduate researcher at \textbf{CUET} (CGPA: 3.52/4.00) with \textbf{3 published IEEE Xplore papers} (2 as first author) and \textbf{2 accepted papers at IEEE OMLET 2026} spanning \textbf{Vision Transformers, Retrieval-Augmented Generation (RAG), Explainable AI (SHAP), and IoT Security}. Experienced in end-to-end research methodology---problem formulation, literature review, experimental design, ablation/error analysis, and IEEE LaTeX manuscript writing---in close coordination with faculty supervisors and multi-author teams. Passionate technical educator and mentor, authoring \textbf{NextGen AI Docs} (an open-source Bengali AI Engineering curriculum) and leading student tech seminars and academic mentoring at CUET.
+}
+
+%-----------EDUCATION-----------
+\section{Education}
+\vspace{1.5pt}
+\noindent\textbf{Chittagong University of Engineering and Technology (CUET)} \hfill \textbf{Chittagong, Bangladesh} \\
+\textit{B.Sc. in Computer Science and Engineering -- CGPA: 3.52 / 4.00 (122 Credits Completed)} \hfill \textit{Jan 2023 -- Present}
+\begin{itemize}[leftmargin=12pt, topsep=1pt, itemsep=1pt, parsep=0pt]
+  \item \textbf{Undergraduate Thesis}: \textit{BondhuAI-BN: Culturally-Aware Bengali Mental Health Support via Scoped Multi-Agent RAG with Domain-Adaptive Fine-Tuning}.
+\end{itemize}
+
+\vspace{1.5pt}
+\noindent\textbf{Dhaka City College} \hfill \textbf{Dhaka, Bangladesh} \\
+\textit{Higher Secondary Certificate (HSC) -- Science -- GPA: 5.00 / 5.00} \hfill \textit{2019 -- 2021}
+
+%-----------RESEARCH PUBLICATIONS-----------
+\section{Research Publications (3 Published in IEEE Xplore · 2 Accepted)}
+\begin{itemize}[leftmargin=12pt, topsep=1pt, itemsep=2.2pt, parsep=0pt]
+  \small\raggedright{
+    \item \textbf{An Explainable Machine Learning and Ensemble Voting Classifier for Cyber Attack Detection in Highly Imbalanced IoT Networks} \mbox{\textbf{\color{accent}[Published · First Author]}} \\
+    \textbf{Ashraf-Ul-Islam}, Towhidul Islam, Mahfuzulhoq Chowdhury, Riad Hossain -- \textit{2026 IEEE International Conference on Data Science and Business Systems (ICDSBS)}, Singapore (Published Aug 2026). \href{https://ieeexplore.ieee.org/document/11634937}{\color{primary}\textbf{IEEE Xplore}} $|$ DOI: \href{https://doi.org/10.1109/ICDSBS69077.2026.11634937}{\color{primary}10.1109/ICDSBS69077.2026.11634937}
+
+    \item \textbf{Vision Transformer-Based Detection of Counterfeit Bangladeshi Banknotes Using the DeiT-Tiny Architecture} \textbf{\color{accent}[Published · First Author]} \\
+    \textbf{Ashraf-Ul-Islam}, Towhidul Islam, Kahakashan Ashraf, Mahfuzulhoq Chowdhury -- \textit{2026 IEEE 9th International Conference on Circuit, Power \& Computing Technologies (ICCPCT)}, India (Published Aug 2026). \href{https://ieeexplore.ieee.org/document/11654969}{\color{primary}\textbf{IEEE Xplore}} $|$ DOI: \href{https://doi.org/10.1109/ICCPCT70290.2026.11654969}{\color{primary}10.1109/ICCPCT70290.2026.11654969}
+
+    \item \textbf{A Traffic Rules Violation Prediction Scheme Based on Hybrid Stacking Ensemble Classifier and SHAP Analysis} \textbf{\color{accent}[Published · IEEE Xplore]} \\
+    Mahfuzulhoq Chowdhury, Oarisa Rebayet, Ifath Jeba Chowdhury, \textbf{Ashraf-Ul-Islam}, Isnat Mehrin Sami, Snaholata Mondal -- \textit{2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence \& Networking (QPAIN)}, Chittagong (Published Jun 2026). \href{https://ieeexplore.ieee.org/document/11545783}{\color{primary}\textbf{IEEE Xplore}} $|$ DOI: \href{https://doi.org/10.1109/QPAIN69676.2026.11545783}{\color{primary}10.1109/QPAIN69676.2026.11545783}
+
+    \item \textbf{CCMK-RAG: Content-Conditioned Multi-Key Watermarking for Passage-Level Attribution in Retrieval-Augmented Generation} \textbf{[Accepted]} \\
+    Towhidul Islam, \textbf{Ashraful Islam}, Mahfuzul Hoq Chowdhury -- \textit{IEEE OMLET 2026} (Accepted for Presentation \& Proceedings).
+
+    \item \textbf{Section-Aware Retrieval-Augmented Generation for Bangladesh Labour Law Question Answering: A Comparative Study} \textbf{[Accepted]} \\
+    Towhidul Islam, \textbf{Ashraf-Ul-Islam}, Mahfuzulhoq Chowdhury -- \textit{IEEE OMLET 2026} (Accepted for Presentation \& Proceedings).
+
+    \item \textbf{Unveiling Facial Forensic Traces: A Hybrid Xception-Vision Transformer Framework for Robust Morphing Attack Detection with 10-Channel Feature Fusion} \textbf{[In Progress · First Author]} \\
+    \textbf{Ashraful Islam}, Towhidul Islam, Dr. Mahfuzulhoq Chowdhury -- \textit{Working Manuscript (Target Journal, 2026)}.
+  }
+\end{itemize}
+
+%-----------RESEARCH, TEACHING & INDUSTRY EXPERIENCE-----------
+\section{Research, Teaching \& Industry Experience}
+
+\experienceEntry
+  {CUET Research \& Academic Mentoring}{Chattogram, Bangladesh}
+  {Undergraduate AI Researcher \& Student Leader}{Jan 2023 -- Present}
+  {
+    \item Collaborated directly with faculty supervisor \textbf{Dr. Mahfuzulhoq Chowdhury} and multi-author student teams across \textbf{6 research papers}, managing problem formulation, literature reviews, experimental pipelines, SHAP/ablation analysis, and IEEE LaTeX revisions.
+    \item Served as \textbf{General Secretary} (Cox's Bazar Student Forum, CUET) and \textbf{Coordinator} (Cox's Bazar Student Society), organizing technical seminars, peer study sessions, and academic mentoring for undergraduate students.
+  }
+
+\experienceEntry
+  {NextGen AI -- Open-Source Bengali AI Curriculum}{\href{https://my-portfolio-six-rho-oi8o5wsv8i.vercel.app/NextGen-AI/}{\color{primary}NextGen AI Docs}}
+  {Founder, Technical Author \& Educator}{2025 -- Present}
+  {
+    \item Authored and maintain a structured \textbf{Bangla AI Engineering guide} covering LangChain, LlamaIndex, LangGraph, RAG architectures, MLOps \& LLMOps, Django REST Framework, and AI/ML interview preparation with step-by-step code walkthroughs.
+    \item Translated complex deep learning, agentic workflow, and evaluation concepts into accessible learning modules tailored for Bangladeshi CS/AI learners.
+  }
+
+\newpage
+
+%-----------PAGE 2-----------
+\section{Research, Teaching \& Industry Experience (Continued)}
+
+\experienceEntry
+  {Poridhi.io}{Dhaka, Bangladesh (Hybrid)}
+  {Machine Learning \& DataOps Intern}{Aug 2026 -- Present}
+  {
+    \item Engineered automated \textbf{DataOps pipelines} for data ingestion, quality validation, and feature preprocessing supporting scalable ML model training and experimentation workflows.
+    \item Developed containerized AI microservices and RESTful inference endpoints with \textbf{Python, FastAPI, Docker, and CI/CD}, plus reproducible experiment tracking and \textbf{LangChain/LangGraph} agentic workflows.
+  }
+
+\experienceEntry
+  {Synesis IT PLC}{Dhaka, Bangladesh (On-site)}
+  {AI \& Software Engineering Trainee (Industrial Attachment)}{Sep 2026}
+  {
+    \item Researched and engineered \textbf{NoteCheck}---an AI counterfeit Bangladeshi banknote authenticator combining a fine-tuned \textbf{DeiT-Tiny Vision Transformer} ($\sim$97.88\% accuracy) with OpenCV 4-point homography rectification and LAB-space CLAHE normalization.
+    \item Translated the industrial research into a peer-reviewed publication at \textbf{IEEE ICCPCT 2026} and deployed the live FastAPI + React web application on Render.
+  }
+
+%-----------SKILLS-----------
+\section{Technical \& Research Skills}
+\begin{itemize}[leftmargin=12pt, label={$\bullet$}, topsep=1pt, itemsep=1.8pt, parsep=0pt]
+  \small{
+    \item \textbf{Research Methodology \& Writing}: Problem Formulation, Literature Review, Experimental Design, Ablation \& Error Analysis, Explainable AI (SHAP), Academic Paper Writing (LaTeX / IEEE Format), Reproducible ML Pipelines
+    \item \textbf{Machine Learning \& Deep Learning}: PyTorch, TensorFlow, Scikit-Learn, XGBoost, Vision Transformers (DeiT/ViT), OpenCV, NLP, Reinforcement Learning (DQN), Class Imbalance Handling (SMOTE-Tomek), Optuna
+    \item \textbf{Generative AI \& LLMs}: RAG Pipelines, Multi-Agent Systems, LangChain, LangGraph, LoRA Fine-Tuning, Hugging Face, Vector DBs (FAISS, Chroma), Prompt Engineering, Passage Attribution / Watermarking, Gemini API
+    \item \textbf{MLOps, Backend \& Tools}: Python, C++, C, SQL, JavaScript, FastAPI, Django \& DRF, Docker, MLflow, CI/CD, PostgreSQL, AWS (S3, CloudFront), Git/GitHub, Linux, Jupyter, Streamlit, React
+  }
+\end{itemize}
+
+%-----------SELECTED RESEARCH & AI/ML PROJECTS-----------
+\section{Selected Research \& AI / ML Projects}
+
+\projectEntry
+  {BondhuAI-BN: Culturally-Aware Bengali Mental Health Support (Undergraduate Thesis)}
+  {Tech: Python, LangChain, LangGraph, LoRA, Hugging Face, PyTorch, FastAPI}
+  {https://github.com/ashraf1600}
+  {
+    \item Architected a scoped multi-agent RAG counseling system with intent routing, empathetic response synthesis, and safety guardrails tailored for Bengali mental health support.
+    \item Applied domain-adaptive \textbf{LoRA fine-tuning} on open-source LLMs with scoped vector retrieval to reduce hallucinations and improve cultural relevance.
+  }
+
+\projectEntry
+  {NoteCheck AI: Vision Transformer Counterfeit Banknote Authenticator (IEEE ICCPCT 2026)}
+  {Tech: PyTorch, DeiT-Tiny ViT, OpenCV, CLAHE, FastAPI, React 18, Docker}
+  {https://github.com/CUET-Synesis-IT/NoteCheck}
+  {
+    \item Built an automated OpenCV preprocessing pipeline (bilateral filtering, Canny edges, Otsu thresholding, 4-point homography) feeding a fine-tuned DeiT-Tiny ViT achieving \textbf{$\sim$97.88\% accuracy}.
+    \item Deployed live end-to-end authentication platform (\href{https://notecheck-frontend.onrender.com/}{\color{primary}notecheck-frontend.onrender.com}).
+  }
+
+\projectEntry
+  {CCMK-RAG: Content-Conditioned Watermarked RAG (IEEE OMLET 2026)}
+  {Tech: Python, PyTorch, Transformers, FAISS, LangChain, RAG Evaluation}
+  {https://github.com/ashraf1600}
+  {
+    \item Designed a content-conditioned multi-key watermarking framework for granular passage-level attribution and provenance verification in Retrieval-Augmented Generation outputs.
+    \item Demonstrated strong watermark recovery and attribution precision across benchmark corpora while preserving semantic fluency.
+  }
+
+\projectEntry
+  {Intelligent Traffic Light Control via Deep Reinforcement Learning}
+  {Tech: Python, Deep Q-Networks (DQN), SUMO Traffic Simulator, PyTorch, NumPy}
+  {https://github.com/ashraf1600/Traffic_Light_Control_using_Reinforcement_Learning}
+  {
+    \item Formulated an adaptive traffic signal control agent using DQN integrated with SUMO, reducing average intersection wait times by \textbf{$>$25\%} over static signal timing baselines.
+  }
+
+\projectEntry
+  {E-Commerce Fraud Detection Engine (Imbalanced Tabular ML)}
+  {Tech: Python, XGBoost, Scikit-Learn, SMOTE-Tomek, Optuna, Flask, Docker}
+  {https://github.com/ashraf1600/Fraud-Detection-ML}
+  {
+    \item Built an end-to-end fraud detection pipeline addressing extreme class imbalance with SMOTE-Tomek and Bayesian Optuna tuning, packaged into a Dockerized Flask API delivering sub-100ms inference.
+  }
+
+%-----------CERTIFICATIONS, COMPETITIVE PROGRAMMING & LEADERSHIP-----------
+\section{Certifications, Competitive Programming \& Leadership}
+\begin{itemize}[leftmargin=12pt, topsep=1pt, itemsep=1.6pt, parsep=0pt]
+  \small{
+    \item \textbf{Competitive Programming}: Solved \textbf{500+ algorithmic problems} across Codeforces (\href{https://codeforces.com/profile/The_phoenix}{\color{primary}\textit{The\_phoenix}}, Max Rating: 1133, 335+ solved), LeetCode (\textit{noobashraf21}, 120+ solved), and HackerRank.
+    \item \textbf{Leadership \& Mentoring}: \textbf{General Secretary} -- Cox's Bazar Student Forum, CUET; \textbf{Coordinator} -- Cox's Bazar Student Society (organized tech seminars, student welfare initiatives, and peer academic mentoring).
+    \item \textbf{Certifications}: Full Stack Data Science with Generative AI Bootcamp 1.0 (Inception BD) $|$ Complete Data Science, ML, DL \& NLP Bootcamp (Udemy, Oct 2025) $|$ Exploratory Data Analysis in Python (Udemy, Feb 2026) $|$ Divide \& Conquer, Sorting \& Randomized Algorithms (Stanford / Coursera) $|$ Database Structures with MySQL (Meta) $|$ SQL Intermediate \& Basic (HackerRank).
+  }
+\end{itemize}
+
+\end{document}
