@@ -63,3 +63,4 @@ flowchart TD
 
 ### Part III: Fine-Tuning Mathematics and PEFT
 - [Chapter 7: Mathematical Foundation](/fine-tuning/ch07-mathematical-foundation)
+- [Chapter 8: Parameter-Efficient Fine-Tuning (PEFT)](/fine-tuning/ch08-peft-overview)
