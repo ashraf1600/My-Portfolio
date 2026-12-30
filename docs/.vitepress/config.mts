@@ -555,10 +555,17 @@ export default withMermaid(
 
         '/fine-tuning/': [
           {
-            text: 'Fine-tuning',
-            collapsed: true,
+            text: 'Series Overview',
+            collapsed: false,
             items: [
-              { text: 'Introduction', link: '/fine-tuning/' }
+              { text: 'LLM Fine-Tuning মাস্টারক্লাস পরিচিতি', link: '/fine-tuning/' }
+            ]
+          },
+          {
+            text: 'Part I: LLM & Training Foundation',
+            collapsed: false,
+            items: [
+              { text: 'Chapter 1: Introduction to LLMs', link: '/fine-tuning/ch01-introduction-to-llms' }
             ]
           }
         ],
