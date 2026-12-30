@@ -64,3 +64,4 @@ flowchart TD
 ### Part III: Fine-Tuning Mathematics and PEFT
 - [Chapter 7: Mathematical Foundation](/fine-tuning/ch07-mathematical-foundation)
 - [Chapter 8: Parameter-Efficient Fine-Tuning (PEFT)](/fine-tuning/ch08-peft-overview)
+- [Chapter 9: LoRA — Low-Rank Adaptation](/fine-tuning/ch09-lora-low-rank-adaptation)
