@@ -49,8 +49,12 @@ flowchart TD
 
 ---
 
-## প্রকাশিত অধ্যায়সমূহ (Part I: LLM & Training Foundation)
+## প্রকাশিত অধ্যায়সমূহ
 
+### Part I: LLM & Training Foundation
 - [Chapter 1: Introduction to Large Language Models](/fine-tuning/ch01-introduction-to-llms)
 - [Chapter 2: How LLMs Are Trained](/fine-tuning/ch02-how-llms-are-trained)
 - [Chapter 3: The Three Stages of LLM Development](/fine-tuning/ch03-three-stages-of-llm-development)
+
+### Part II: Fine-Tuning Fundamentals
+- [Chapter 4: What Is Fine-Tuning?](/fine-tuning/ch04-what-is-fine-tuning)

@@ -569,6 +569,13 @@ export default withMermaid(
               { text: 'Chapter 2: How LLMs Are Trained', link: '/fine-tuning/ch02-how-llms-are-trained' },
               { text: 'Chapter 3: The Three Stages of LLM Development', link: '/fine-tuning/ch03-three-stages-of-llm-development' }
             ]
+          },
+          {
+            text: 'Part II: Fine-Tuning Fundamentals',
+            collapsed: false,
+            items: [
+              { text: 'Chapter 4: What Is Fine-Tuning?', link: '/fine-tuning/ch04-what-is-fine-tuning' }
+            ]
           }
         ],
 
