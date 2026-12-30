@@ -595,7 +595,8 @@ export default withMermaid(
             collapsed: false,
             items: [
               { text: 'Chapter 12: Dataset Preparation', link: '/fine-tuning/ch12-dataset-preparation' },
-              { text: 'Chapter 13: Instruction Dataset & Chat Templates', link: '/fine-tuning/ch13-instruction-dataset-chat-templates' }
+              { text: 'Chapter 13: Instruction Dataset & Chat Templates', link: '/fine-tuning/ch13-instruction-dataset-chat-templates' },
+              { text: 'Chapter 14: Tokenization & Sequence Processing', link: '/fine-tuning/ch14-tokenization-sequence-processing' }
             ]
           }
         ],
