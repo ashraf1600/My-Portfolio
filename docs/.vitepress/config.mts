@@ -586,7 +586,8 @@ export default withMermaid(
               { text: 'Chapter 7: Mathematical Foundation', link: '/fine-tuning/ch07-mathematical-foundation' },
               { text: 'Chapter 8: Parameter-Efficient Fine-Tuning (PEFT)', link: '/fine-tuning/ch08-peft-overview' },
               { text: 'Chapter 9: LoRA — Low-Rank Adaptation', link: '/fine-tuning/ch09-lora-low-rank-adaptation' },
-              { text: 'Chapter 10: QLoRA and Quantization', link: '/fine-tuning/ch10-qlora-and-quantization' }
+              { text: 'Chapter 10: QLoRA and Quantization', link: '/fine-tuning/ch10-qlora-and-quantization' },
+              { text: 'Chapter 11: Other PEFT Techniques', link: '/fine-tuning/ch11-other-peft-techniques' }
             ]
           }
         ],
