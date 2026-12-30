@@ -59,3 +59,4 @@ flowchart TD
 ### Part II: Fine-Tuning Fundamentals
 - [Chapter 4: What Is Fine-Tuning?](/fine-tuning/ch04-what-is-fine-tuning)
 - [Chapter 5: When to Use Fine-Tuning, RAG, or Prompt Engineering](/fine-tuning/ch05-fine-tuning-vs-rag-vs-prompting)
+- [Chapter 6: Types of Fine-Tuning](/fine-tuning/ch06-types-of-fine-tuning)
