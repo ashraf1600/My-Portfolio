@@ -583,7 +583,8 @@ export default withMermaid(
             text: 'Part III: Fine-Tuning Math & PEFT',
             collapsed: false,
             items: [
-              { text: 'Chapter 7: Mathematical Foundation', link: '/fine-tuning/ch07-mathematical-foundation' }
+              { text: 'Chapter 7: Mathematical Foundation', link: '/fine-tuning/ch07-mathematical-foundation' },
+              { text: 'Chapter 8: Parameter-Efficient Fine-Tuning (PEFT)', link: '/fine-tuning/ch08-peft-overview' }
             ]
           }
         ],
