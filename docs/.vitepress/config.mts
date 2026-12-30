@@ -594,7 +594,8 @@ export default withMermaid(
             text: 'Part IV: Data Engineering',
             collapsed: false,
             items: [
-              { text: 'Chapter 12: Dataset Preparation', link: '/fine-tuning/ch12-dataset-preparation' }
+              { text: 'Chapter 12: Dataset Preparation', link: '/fine-tuning/ch12-dataset-preparation' },
+              { text: 'Chapter 13: Instruction Dataset & Chat Templates', link: '/fine-tuning/ch13-instruction-dataset-chat-templates' }
             ]
           }
         ],

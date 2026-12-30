@@ -70,3 +70,4 @@ flowchart TD
 
 ### Part IV: Fine-Tuning Data Engineering
 - [Chapter 12: Dataset Preparation](/fine-tuning/ch12-dataset-preparation)
+- [Chapter 13: Instruction Dataset and Chat Templates](/fine-tuning/ch13-instruction-dataset-chat-templates)
