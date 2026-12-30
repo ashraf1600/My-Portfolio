@@ -603,7 +603,9 @@ export default withMermaid(
             text: 'Part V: Implementation Ecosystem',
             collapsed: false,
             items: [
-              { text: 'Chapter 15: Hugging Face Ecosystem', link: '/fine-tuning/ch15-huggingface-ecosystem' }
+              { text: 'Chapter 15: Hugging Face Ecosystem', link: '/fine-tuning/ch15-huggingface-ecosystem' },
+              { text: 'Chapter 16: Environment & Model Selection', link: '/fine-tuning/ch16-environment-model-selection' },
+              { text: 'Chapter 17: Fine-Tuning with Transformers & PEFT', link: '/fine-tuning/ch17-finetuning-transformers-peft' }
             ]
           }
         ],

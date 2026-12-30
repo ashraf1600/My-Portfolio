@@ -75,3 +75,5 @@ flowchart TD
 
 ### Part V: Fine-Tuning Implementation Ecosystem
 - [Chapter 15: Hugging Face Ecosystem](/fine-tuning/ch15-huggingface-ecosystem)
+- [Chapter 16: Environment and Model Selection](/fine-tuning/ch16-environment-model-selection)
+- [Chapter 17: Fine-Tuning with Hugging Face Transformers and PEFT](/fine-tuning/ch17-finetuning-transformers-peft)
