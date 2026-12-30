@@ -575,7 +575,8 @@ export default withMermaid(
             collapsed: false,
             items: [
               { text: 'Chapter 4: What Is Fine-Tuning?', link: '/fine-tuning/ch04-what-is-fine-tuning' },
-              { text: 'Chapter 5: Fine-Tuning vs RAG vs Prompting', link: '/fine-tuning/ch05-fine-tuning-vs-rag-vs-prompting' }
+              { text: 'Chapter 5: Fine-Tuning vs RAG vs Prompting', link: '/fine-tuning/ch05-fine-tuning-vs-rag-vs-prompting' },
+              { text: 'Chapter 6: Types of Fine-Tuning', link: '/fine-tuning/ch06-types-of-fine-tuning' }
             ]
           }
         ],
