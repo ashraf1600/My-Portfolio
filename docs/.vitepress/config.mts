@@ -565,7 +565,8 @@ export default withMermaid(
             text: 'Part I: LLM & Training Foundation',
             collapsed: false,
             items: [
-              { text: 'Chapter 1: Introduction to LLMs', link: '/fine-tuning/ch01-introduction-to-llms' }
+              { text: 'Chapter 1: Introduction to LLMs', link: '/fine-tuning/ch01-introduction-to-llms' },
+              { text: 'Chapter 2: How LLMs Are Trained', link: '/fine-tuning/ch02-how-llms-are-trained' }
             ]
           }
         ],
