@@ -566,7 +566,8 @@ export default withMermaid(
             collapsed: false,
             items: [
               { text: 'Chapter 1: Introduction to LLMs', link: '/fine-tuning/ch01-introduction-to-llms' },
-              { text: 'Chapter 2: How LLMs Are Trained', link: '/fine-tuning/ch02-how-llms-are-trained' }
+              { text: 'Chapter 2: How LLMs Are Trained', link: '/fine-tuning/ch02-how-llms-are-trained' },
+              { text: 'Chapter 3: The Three Stages of LLM Development', link: '/fine-tuning/ch03-three-stages-of-llm-development' }
             ]
           }
         ],
