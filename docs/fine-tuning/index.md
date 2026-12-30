@@ -67,3 +67,6 @@ flowchart TD
 - [Chapter 9: LoRA — Low-Rank Adaptation](/fine-tuning/ch09-lora-low-rank-adaptation)
 - [Chapter 10: QLoRA and Quantization](/fine-tuning/ch10-qlora-and-quantization)
 - [Chapter 11: Other PEFT Techniques](/fine-tuning/ch11-other-peft-techniques)
+
+### Part IV: Fine-Tuning Data Engineering
+- [Chapter 12: Dataset Preparation](/fine-tuning/ch12-dataset-preparation)

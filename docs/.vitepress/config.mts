@@ -589,6 +589,13 @@ export default withMermaid(
               { text: 'Chapter 10: QLoRA and Quantization', link: '/fine-tuning/ch10-qlora-and-quantization' },
               { text: 'Chapter 11: Other PEFT Techniques', link: '/fine-tuning/ch11-other-peft-techniques' }
             ]
+          },
+          {
+            text: 'Part IV: Data Engineering',
+            collapsed: false,
+            items: [
+              { text: 'Chapter 12: Dataset Preparation', link: '/fine-tuning/ch12-dataset-preparation' }
+            ]
           }
         ],
 
