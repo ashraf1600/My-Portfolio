@@ -598,6 +598,13 @@ export default withMermaid(
               { text: 'Chapter 13: Instruction Dataset & Chat Templates', link: '/fine-tuning/ch13-instruction-dataset-chat-templates' },
               { text: 'Chapter 14: Tokenization & Sequence Processing', link: '/fine-tuning/ch14-tokenization-sequence-processing' }
             ]
+          },
+          {
+            text: 'Part V: Implementation Ecosystem',
+            collapsed: false,
+            items: [
+              { text: 'Chapter 15: Hugging Face Ecosystem', link: '/fine-tuning/ch15-huggingface-ecosystem' }
+            ]
           }
         ],
 

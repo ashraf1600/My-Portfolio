@@ -72,3 +72,6 @@ flowchart TD
 - [Chapter 12: Dataset Preparation](/fine-tuning/ch12-dataset-preparation)
 - [Chapter 13: Instruction Dataset and Chat Templates](/fine-tuning/ch13-instruction-dataset-chat-templates)
 - [Chapter 14: Tokenization and Sequence Processing](/fine-tuning/ch14-tokenization-sequence-processing)
+
+### Part V: Fine-Tuning Implementation Ecosystem
+- [Chapter 15: Hugging Face Ecosystem](/fine-tuning/ch15-huggingface-ecosystem)
