@@ -1,0 +1,54 @@
+---
+title: "LLM Fine-Tuning মাস্টারক্লাস — বাংলা সম্পূর্ণ গাইড"
+description: "Large Language Model (LLM) Fine-Tuning এর সম্পূর্ণ বাংলা ব্লগ সিরিজ: LLM ফাউন্ডেশন, LoRA, QLoRA, Data Engineering, TRL, Unsloth, RLHF, DPO, Evaluation, এবং প্রোডাকশন ডিপ্লয়মেন্ট।"
+head:
+  - - meta
+    - name: keywords
+      content: llm fine-tuning bangla, lora qlora bangla guide, peft tutorial bangla, trl sfttrainer, dpo rlhf bangla, nextgen ai docs
+---
+
+# LLM Fine-Tuning মাস্টারক্লাস (Beginner to Advanced)
+
+স্বাগতম **NextGen AI** এর সম্পূর্ণ **Large Language Model (LLM) Fine-Tuning** বাংলা সিরিজে। এই ৩২ চ্যাপ্টারের ধারাবাহিক গাইডে আপনি একদম শূন্য থেকে শুরু করে প্রোডাকশন-গ্রেড LLM ফাইন-টিউনিং, অ্যালাইনমেন্ট (RLHF/DPO), ইভ্যালুয়েশন এবং ডিপ্লয়মেন্ট শিখবেন।
+
+::: info এই সিরিজটি কাদের জন্য?
+আপনি যদি Python এবং বেসিক Machine Learning সম্পর্কে পরিচিত হন এবং প্রি-ট্রেইন্ড LLM কে নিজের ডোমেইন, বাংলা ভাষা বা নির্দিষ্ট প্রোডাকশন টাস্কের জন্য কাস্টমাইজ করতে চান, তবে এই সিরিজটি আপনার জন্য। কোনো ধারণা আগেই ব্যাখ্যা না করে পরের চ্যাপ্টারে ব্যবহার করা হবে না।
+:::
+
+---
+
+## সম্পূর্ণ লার্নিং রোডম্যাপ (৮টি Part · ৩২টি Chapter)
+
+```mermaid
+flowchart TD
+    P1["Part I (Ch 1-3)<br/>LLM Architecture, Pre-training & 3 Stages"] --> P2["Part II (Ch 4-6)<br/>Fine-Tuning Fundamentals & RAG vs FT"]
+    P2 --> P3["Part III (Ch 7-11)<br/>Math Foundation, PEFT, LoRA, QLoRA & DoRA"]
+    P2 --> P4["Part IV (Ch 12-14)<br/>Dataset Prep, Chat Templates & Tokenization"]
+    P3 --> P5["Part V (Ch 15-20)<br/>HF Stack, TRL, Unsloth, LLaMA-Factory & APIs"]
+    P4 --> P5
+    P5 --> P6["Part VI (Ch 21-24)<br/>Preference Data, RLHF, DPO & Advanced Strategies"]
+    P5 --> P7["Part VII (Ch 25-28)<br/>Evaluation, Troubleshooting, Serving & Ops"]
+    P6 --> P8["Part VIII (Ch 29-32)<br/>3 Practical Projects + Production Capstone"]
+    P7 --> P8
+```
+
+উপরের ডায়াগ্রামটি এই সিরিজের শেখার ক্রম দেখায়। প্রথম দুই পার্টে LLM এবং Fine-Tuning এর ভিত্তি পরিষ্কার করে, পার্ট ৩ ও ৪-এ গণিত ও ডেটা ইঞ্জিনিয়ারিং শেখানো হয়েছে, যাতে পার্ট ৫ থেকে ৮-এর বাস্তব ইমপ্লিমেন্টেশন ও প্রোডাকশন সিস্টেম সহজে বোঝা যায়।
+
+---
+
+## ধারাবাহিক প্রজেক্ট ও টেক স্ট্যাক
+
+পুরো সিরিজে র‍্যান্ডম মডেল বদল না করে একটি ধারাবাহিক ওয়ার্কস্পেস (`nextgen-ft-lab/`) ও কনসিস্টেন্ট টেক স্ট্যাক ব্যবহার করা হবে:
+
+| উপাদান | নির্বাচিত স্ট্যাক |
+|---|---|
+| **প্রাইমারি মডেল ফ্যামিলি** | `Qwen/Qwen2.5-3B-Instruct` (16GB T4/লোকাল GPU উপযোগী) এবং `Qwen/Qwen2.5-7B-Instruct` (24GB+ VRAM) |
+| **Core Training Libraries** | PyTorch, Hugging Face `transformers`, `datasets`, `tokenizers`, `peft`, `trl`, `accelerate`, `bitsandbytes`, `safetensors` |
+| **Optimization & UI Tooling** | `unsloth`, `LLaMA-Factory` |
+| **RAG & Serving** | `sentence-transformers`, `faiss-cpu`, `vllm`, `ollama`, `FastAPI`, `Docker`, `MLflow` |
+
+---
+
+## প্রথম অধ্যায় শুরু করুন
+
+- [Chapter 1: Introduction to Large Language Models](/fine-tuning/ch01-introduction-to-llms)
